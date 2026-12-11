@@ -1,561 +1,574 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Immigrant Women Resources Organization</title>
-<meta name="description" content="A local nonprofit helping immigrant and refugee women find their footing: English classes, legal referrals, job readiness, health navigation and community.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20width%3D%22512%22%20height%3D%22512%22%3E%20%3Ctitle%3EImmigrant%20Women%20Resources%20Organization%20mark%3C/title%3E%20%3Cpath%20d%3D%22M50%2050%20C40%2020%2012%2012%209%2033%20C7%2050%2030%2057%2050%2054%20Z%22%20fill%3D%22%23E8A317%22/%3E%20%3Cpath%20d%3D%22M50%2050%20C60%2020%2088%2012%2091%2033%20C93%2050%2070%2057%2050%2054%20Z%22%20fill%3D%22%23E8A317%22/%3E%20%3Cpath%20d%3D%22M50%2056%20C33%2057%2016%2067%2022%2081%20C28%2092%2046%2080%2050%2060%20Z%22%20fill%3D%22%232E7D6B%22/%3E%20%3Cpath%20d%3D%22M50%2056%20C67%2057%2084%2067%2078%2081%20C72%2092%2054%2080%2050%2060%20Z%22%20fill%3D%22%232E7D6B%22/%3E%20%3Cg%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%221.6%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.85%22%3E%20%3Cpath%20d%3D%22M47%2050%20C38%2040%2026%2032%2016%2031%22/%3E%3Cpath%20d%3D%22M53%2050%20C62%2040%2074%2032%2084%2031%22/%3E%20%3Cpath%20d%3D%22M47%2059%20C40%2066%2033%2072%2028%2079%22/%3E%3Cpath%20d%3D%22M53%2059%20C60%2066%2067%2072%2072%2079%22/%3E%20%3C/g%3E%20%3Ccircle%20cx%3D%2250%22%20cy%3D%2235%22%20r%3D%225.2%22%20fill%3D%22%23241F45%22/%3E%20%3Cpath%20d%3D%22M50%2042%20C46.5%2042%2045.5%2050%2046.4%2060%20L43%2083%20Q50%2086.5%2057%2083%20L53.6%2060%20C54.5%2050%2053.5%2042%2050%2042%20Z%22%20fill%3D%22%23241F45%22/%3E%20%3Cpath%20d%3D%22M48%2030.5%20C46%2024%2042%2020%2038%2019%22%20stroke%3D%22%23241F45%22%20stroke-width%3D%221.6%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%20%3Cpath%20d%3D%22M52%2030.5%20C54%2024%2058%2020%2062%2019%22%20stroke%3D%22%23241F45%22%20stroke-width%3D%221.6%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%20%3C/svg%3E%20">
+<title>Immigrant Women Resources</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --gold:#E8A317; --gold-soft:#FCEFD2;
-    --teal:#2E7D6B; --teal-dark:#1F5C4E; --teal-soft:#E3F1ED;
-    --ink:#241F45; --ink-2:#4A4566; --muted:#6B6785;
-    --paper:#FFFBF4; --white:#fff; --line:#ECE5D8;
-    --radius:18px;
-    --display:'Bricolage Grotesque','Avenir Next','Helvetica Neue',Arial,sans-serif;
-    --body:'Source Sans 3','Avenir Next','Helvetica Neue',Arial,sans-serif;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:var(--body);font-size:18px;line-height:1.6;color:var(--ink);background:var(--paper)}
-  img{max-width:100%;display:block}
-  a{color:var(--teal-dark)}
-  h1,h2,h3{font-family:var(--display);line-height:1.12;letter-spacing:-.02em}
-  .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
-  .eyebrow{font-weight:700;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
-  section{padding:96px 0}
-  .section-head{max-width:680px;margin-bottom:48px}
-  .section-head h2{font-size:clamp(2rem,4vw,2.8rem);margin:10px 0 14px}
-  .section-head p{color:var(--ink-2)}
-  .skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;z-index:100}
-  .skip:focus{left:8px}
-  :focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
-
-  /* Buttons */
-  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:1rem;text-decoration:none;padding:14px 26px;border-radius:999px;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s,color .15s}
-  .btn:hover{transform:translateY(-2px)}
-  .btn-gold{background:var(--gold);color:var(--ink)}
-  .btn-gold:hover{background:#F2B53A}
-  .btn-teal{background:var(--teal);color:#fff}
-  .btn-teal:hover{background:var(--teal-dark)}
-  .btn-ghost{border-color:var(--ink);color:var(--ink);background:transparent}
-  .btn-ghost:hover{background:var(--ink);color:#fff}
-
-  /* Top bar + nav */
-  .topbar{background:var(--ink);color:#E9E6F5;font-size:.88rem}
-  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
-  .topbar a{color:var(--gold);font-weight:700;text-decoration:none}
-  .langs{display:flex;gap:4px;flex-wrap:wrap}
-  .langs button{background:none;border:1px solid rgba(255,255,255,.25);color:#E9E6F5;font:inherit;font-size:.8rem;padding:3px 10px;border-radius:999px;cursor:pointer}
-  .langs button[aria-pressed="true"]{background:var(--gold);color:var(--ink);border-color:var(--gold);font-weight:700}
-  header.nav{position:sticky;top:0;z-index:50;background:rgba(255,251,244,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-  header.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
-  .brand svg{height:50px;width:auto;display:block}
-  nav ul{display:flex;gap:28px;list-style:none;align-items:center}
-  nav a{text-decoration:none;color:var(--ink);font-weight:600}
-  nav a:not(.btn):hover{color:var(--teal)}
-  .menu-btn{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer;color:var(--ink)}
-
-  /* Hero */
-  .hero{padding:72px 0 96px;position:relative;overflow:hidden}
-  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-  .hero h1{font-size:clamp(2.6rem,6vw,4.4rem);font-weight:800;margin:14px 0 22px}
-  .hero h1 em{font-style:normal;color:var(--teal);position:relative;white-space:nowrap}
-  .hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.22em;background:var(--gold);opacity:.45;z-index:-1;border-radius:4px}
-  .hero p.lead{font-size:1.25rem;color:var(--ink-2);max-width:560px;margin-bottom:32px}
-  .hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
-  .hero-art{position:relative;aspect-ratio:1;max-width:440px;justify-self:center;width:100%}
-  .hero-art .blob{position:absolute;inset:0;background:radial-gradient(circle at 30% 30%,var(--gold-soft),transparent 60%),radial-gradient(circle at 70% 75%,var(--teal-soft),transparent 60%);border-radius:50%}
-  .hero-art .hero-mark{position:relative;display:block;width:78%;height:auto;margin:11% auto 0;animation:float 6s ease-in-out infinite}
-  @keyframes float{50%{transform:translateY(-12px) rotate(-1.5deg)}}
-  @media (prefers-reduced-motion:reduce){.hero-art .hero-mark{animation:none}html{scroll-behavior:auto}}
-  .hero-note{display:flex;align-items:center;gap:10px;margin-top:28px;color:var(--muted);font-size:.95rem}
-  .hero-note .dot{width:10px;height:10px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 5px var(--teal-soft)}
-
-  /* Stats */
-  .stats{background:var(--ink);color:#fff;padding:56px 0}
-  .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
-  .stat b{display:block;font-family:var(--display);font-size:2.8rem;color:var(--gold);line-height:1}
-  .stat span{color:#CFCBE3;font-size:.98rem}
-
-  /* Services */
-  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-  .card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:30px;transition:transform .2s,box-shadow .2s}
-  .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -20px rgba(36,31,69,.25)}
-  .icon{width:54px;height:54px;border-radius:14px;display:grid;place-items:center;margin-bottom:18px}
-  .icon svg{width:28px;height:28px}
-  .icon.g{background:var(--gold-soft);color:#A9740A}
-  .icon.t{background:var(--teal-soft);color:var(--teal)}
-  .card h3{font-size:1.3rem;margin-bottom:8px}
-  .card p{color:var(--ink-2);font-size:1rem}
-
-  /* About / split */
-  .about{background:var(--teal-soft)}
-  .split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
-  .values{list-style:none;display:grid;gap:18px;margin-top:28px}
-  .values li{display:flex;gap:14px;align-items:flex-start}
-  .values li::before{content:"";flex:none;width:12px;height:12px;margin-top:8px;border-radius:50% 50% 50% 0;background:var(--gold);transform:rotate(-45deg)}
-  .quote-card{background:var(--white);border-radius:24px;padding:40px;position:relative;box-shadow:0 24px 50px -28px rgba(36,31,69,.35)}
-  .quote-card::before{content:"\201C";position:absolute;top:-18px;left:28px;font-family:var(--display);font-size:7rem;line-height:1;color:var(--gold)}
-  .quote-card blockquote{font-family:var(--display);font-size:1.45rem;line-height:1.35;font-weight:600;margin-top:16px}
-  .quote-card figcaption{margin-top:20px;color:var(--muted);font-size:.98rem}
-  .quote-card figcaption b{color:var(--ink);display:block}
-
-  /* Programs / calendar */
-  .events{display:grid;gap:16px}
-  .event{display:grid;grid-template-columns:96px 1fr auto;gap:24px;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:20px 26px}
-  .date{text-align:center;background:var(--ink);color:#fff;border-radius:14px;padding:10px 0}
-  .date b{display:block;font-family:var(--display);font-size:1.8rem;line-height:1}
-  .date span{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
-  .event h3{font-size:1.2rem}
-  .event p{color:var(--muted);font-size:.95rem}
-  .tag{font-size:.78rem;font-weight:700;padding:5px 12px;border-radius:999px;background:var(--teal-soft);color:var(--teal-dark);white-space:nowrap}
-  .tag.free{background:var(--gold-soft);color:#8A5E06}
-
-  /* Get involved */
-  .involve .grid-3 .card{display:flex;flex-direction:column}
-  .involve .card .btn{margin-top:auto;align-self:flex-start}
-  .involve .card p{margin-bottom:22px}
-  .donate-card{background:var(--ink)!important;color:#fff;border-color:var(--ink)!important}
-  .donate-card p{color:#CFCBE3!important}
-  .amounts{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
-  .amounts button{font:inherit;font-weight:700;padding:8px 16px;border-radius:999px;border:2px solid rgba(255,255,255,.3);background:none;color:#fff;cursor:pointer}
-  .amounts button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--ink)}
-  .impact{font-size:.92rem;color:var(--gold)!important;min-height:2.8em;margin-bottom:18px!important}
-
-  /* Contact */
-  .contact{background:var(--white);border-top:1px solid var(--line)}
-  .info-list{list-style:none;display:grid;gap:22px;margin-top:28px}
-  .info-list li{display:flex;gap:16px}
-  .info-list .icon{margin:0;flex:none;width:46px;height:46px}
-  .info-list b{display:block}
-  .info-list span{color:var(--ink-2)}
-  form{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:36px;display:grid;gap:18px}
-  .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-  label{font-weight:600;font-size:.95rem;display:grid;gap:6px}
-  input,select,textarea{font:inherit;font-size:1rem;padding:12px 14px;border:1.5px solid #D9D1C2;border-radius:12px;background:#fff;color:var(--ink)}
-  input:focus,select:focus,textarea:focus{border-color:var(--teal);outline:none;box-shadow:0 0 0 4px var(--teal-soft)}
-  textarea{min-height:120px;resize:vertical}
-  .fine{font-size:.85rem;color:var(--muted)}
-  .form-ok{display:none;background:var(--teal-soft);color:var(--teal-dark);padding:14px 18px;border-radius:12px;font-weight:600}
-
-  /* Footer */
-  footer{background:var(--ink);color:#CFCBE3;padding:64px 0 32px;font-size:.95rem}
-  .foot{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:40px}
-  .foot .foot-logo{height:48px;width:auto;display:block;filter:brightness(0) invert(1);opacity:.95;margin-bottom:16px}
-  footer h4{color:#fff;font-family:var(--display);font-size:1.05rem;margin-bottom:14px}
-  footer ul{list-style:none;display:grid;gap:8px}
-  footer a{color:#CFCBE3;text-decoration:none}
-  footer a:hover{color:var(--gold)}
-  .legal{border-top:1px solid rgba(255,255,255,.12);margin-top:48px;padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.85rem}
-  .crisis{background:var(--gold);color:var(--ink);text-align:center;padding:12px 24px;font-weight:600;font-size:.95rem}
-  .crisis a{color:var(--ink)}
-
-
-  /* Mission / vision / values */
-  .mv{display:grid;gap:20px}
-  .mv-card{background:var(--white);border-radius:22px;padding:30px 32px;border-left:6px solid var(--teal);box-shadow:0 20px 44px -30px rgba(36,31,69,.4)}
-  .mv-card.vision{border-left-color:var(--gold)}
-  .mv-card p{font-family:var(--display);font-size:1.25rem;line-height:1.4;font-weight:600;margin-top:10px}
-  .values-title{font-size:1.6rem;margin:72px 0 24px}
-  .values-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
-  .value{background:rgba(255,255,255,.7);border:1px solid #CFE5DE;border-radius:var(--radius);padding:24px}
-  .value .num{font-family:var(--display);font-weight:800;color:var(--gold);font-size:1.1rem}
-  .value h4{font-family:var(--display);font-size:1.15rem;margin:6px 0 8px}
-  .value p{font-size:.95rem;color:var(--ink-2)}
-  .stat b{font-size:clamp(1.8rem,3.4vw,2.6rem)!important}
-  @media (max-width:1060px){.values-grid{grid-template-columns:repeat(3,1fr)}}
-  @media (max-width:640px){.values-grid{grid-template-columns:1fr}}
-
-  .credit{text-align:center;margin-top:20px;font-size:.85rem;color:#A9A4C4}
-  /* Responsive */
-  @media (max-width:960px){
-    .hero .wrap,.split{grid-template-columns:1fr}
-    .hero-art{max-width:320px;order:-1}
-    .grid-3{grid-template-columns:1fr 1fr}
-    .stats .wrap{grid-template-columns:1fr 1fr}
-    .foot{grid-template-columns:1fr 1fr}
-    .menu-btn{display:block}
-    nav ul{display:none;position:absolute;top:78px;left:0;right:0;background:var(--paper);flex-direction:column;padding:20px;gap:18px;border-bottom:1px solid var(--line)}
-    nav ul.open{display:flex}
-  }
-  @media (max-width:640px){
-    section{padding:72px 0}
-    .grid-3,.row,.foot{grid-template-columns:1fr}
-    .event{grid-template-columns:72px 1fr}
-    .event .tag{grid-column:2;justify-self:start}
-    .topbar .hours{display:none}
-  }
+/* VOICE  occasion: a warm, trustworthy community website for immigrant women
+   IDEA   an open door: "one place to start", lit from inside
+   PICTURE illustrated doorway scene with women arriving, Somali-sky blue field
+   COLOUR black #0d0d0d ground, orange #ff7a1a bands and buttons, amber #ffb84d accent; one palette in both themes
+   TYPE   Lexend 700 + Lexend 400
+   LAYOUT laptop: title band over full-width scene with text in its quiet corner; phone: title, scene, buttons */
+:root{color-scheme:dark;--bg:#0d0d0d;--ink:#f6f1ea;--soft:#bdb3a7;--blue:#ff7a1a;--sky:#1c1611;--coral:#ffb84d;--line:#3a2c20;--card:#161210;--on:#111111}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Lexend,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.4vw,40px)}h3{font-size:21px}
+p{max-width:68ch;margin:0 0 1em}a{color:var(--blue)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--blue);color:var(--on);text-decoration:none;font-weight:500;border:0;font:inherit;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}.btn.hot{background:var(--coral);color:#1a0d08}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.todo{background:light-dark(#fff1c2,#4a3c10);padding:0 6px;border-radius:4px;font-size:.92em}
+.view{display:none}.view.on{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
 
-<div class="topbar">
-  <div class="wrap">
-    <span class="hours">2727 E. 26TH ST, Suite 15, MINNEAPOLIS · Phone: <a href="tel:+16124733785">612-473-3785</a></span>
-    <div class="langs" role="group" aria-label="Choose language">
-      <button aria-pressed="true" lang="en">English</button>
-      <button lang="es">Español</button>
-      <button lang="so">Soomaali</button>
-      <button lang="ar">العربية</button>
-      <button lang="fr">Français</button>
+<style>
+.alert{background:var(--coral);color:#1a0d08;padding:10px max(5vw,16px);display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:15px}
+.alert b{font-weight:700}.alert span{white-space:nowrap}
+.exit{margin-left:auto;background:#1a0d08;color:#fff;border:0;border-radius:999px;min-height:40px;padding:0 16px;font:inherit;font-weight:500;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;padding:10px max(5vw,16px);max-width:1340px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;margin-right:auto;text-decoration:none;color:var(--ink);font-weight:700;font-size:19px}
+.nav a.l{color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:999px;font-size:15px}
+.nav a.l[aria-current=page]{background:var(--sky);color:var(--blue);font-weight:500}
+@media(max-width:860px){.nav .links{order:3;width:100%;display:flex;overflow-x:auto;gap:2px}.nav a.l{flex:none}}
+</style>
+<div class="alert" role="region" aria-label="Emergency help">
+  <span><b>In danger? Call 911.</b></span>
+  <span>Day One Crisis Line, 24/7: <a href="tel:18662231111" style="color:inherit">1-866-223-1111</a></span>
+  <span>Text 612-399-9995</span>
+  <a class="exit" href="https://www.weather.com" rel="noopener" id="exit">Leave this site</a>
+</div>
+<header class="top">
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="#home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#ff7a1a"/><path d="M11 28V12a6 6 0 0 1 12 0v16" fill="none" stroke="#111" stroke-width="3"/><path d="M14 28V14a3 3 0 0 1 6 0v14" fill="#ff6a4d"/><path d="M17 4l1.4 2.9 3.1.4-2.3 2.2.6 3.1-2.8-1.5-2.8 1.5.6-3.1-2.3-2.2 3.1-.4z" fill="#fff"/></svg>IWR</a>
+    <div class="links">
+      <a class="l" href="#about">About</a><a class="l" href="#services">Services</a><a class="l" href="#mediation">Mediation</a><a class="l" href="#help">Get help</a><a class="l" href="#partners">Service providers</a><a class="l" href="#get-involved">Donate</a><a class="l" href="#contact">Contact</a>
     </div>
+  </nav>
+</header>
+
+<main>
+<!-- HOME -->
+<section class="view" id="v-home">
+<style>
+.hero{background:#0d0d0d;color:var(--ink);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:32px;align-items:center;padding:clamp(28px,5vw,72px) max(5vw,16px)}
+.hero h1{font-size:clamp(42px,6.4vw,78px);line-height:.98;color:var(--blue)}
+.hero p{color:var(--ink);font-size:19px;max-width:36ch}
+.hero .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.hero .btn.alt{color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
+.scene{aspect-ratio:6/5;width:100%;border-radius:22px}
+.pillars{background:var(--blue);color:var(--on);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:22px max(5vw,16px)}
+.pillars div{display:flex;gap:12px;align-items:center;font-weight:700;font-size:19px;line-height:1.15;justify-content:center;text-align:left}
+.pillars svg{flex:none}
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.story .dark{background:#000;color:var(--ink);padding:clamp(28px,5vw,64px) max(5vw,16px)}
+.story .dark h2{color:var(--blue);font-size:clamp(28px,3.4vw,42px)}
+.story .lite{background:var(--sky);padding:clamp(28px,5vw,64px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+.story .lite h3{font-size:clamp(24px,2.6vw,32px)}
+.help3{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.help3 li{display:flex;gap:12px;font-weight:500;font-size:18px}.help3 li::before{content:"";flex:none;width:26px;height:26px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Cpath d='M7 13.5l4 4 8-9' fill='none' stroke='%23111' stroke-width='3'/%3E%3C/svg%3E") center/100% no-repeat}
+.whohelp{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,4vw,48px);align-items:center}
+.scards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:20px}
+.scards article{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--blue);border-radius:16px;padding:22px;display:flex;flex-direction:column}
+.scards h3{color:var(--blue)}.scards p{color:var(--soft);font-size:16px}.scards a.more{margin-top:auto;font-weight:700;color:var(--blue);text-decoration:none}
+.partners{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:16px}.partners span{border:2px solid var(--line);border-radius:14px;padding:16px 26px;font-weight:700;font-size:18px;background:var(--card)}
+.versus{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:18px}
+.versus>div{border-radius:20px;padding:26px}.versus .bad{background:var(--card);border:1px solid var(--line)}.versus .good{background:var(--blue);color:var(--on)}
+.versus ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}.versus li{font-size:18px;font-weight:500;padding-left:30px;position:relative}
+.versus .bad li::before{content:"\00d7";position:absolute;left:0;top:-4px;font-size:26px;color:var(--blue)}
+.versus .good li::before{content:"\2713";position:absolute;left:2px;top:0;font-weight:700}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}
+.how div{text-align:center;padding:10px}.how b{display:grid;place-items:center;width:64px;height:64px;margin:0 auto 12px;border-radius:50%;background:var(--blue);color:var(--on);font-size:28px}.how h3{font-size:20px}
+.ctaband{background:var(--blue);color:var(--on);text-align:center}.ctaband h2{margin-bottom:16px}.ctaband .btn{background:var(--on);color:#ff9a4d}
+.prov{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.prov ul{columns:2;padding-left:20px;margin:0}.prov li{margin-bottom:8px;break-inside:avoid}
+@media(max-width:760px){.hero .wrap,.story,.whohelp,.versus,.prov{grid-template-columns:minmax(0,1fr)}.pillars,.how{grid-template-columns:minmax(0,1fr)}.pillars div{justify-content:flex-start}.prov ul{columns:1}}
+</style>
+<div class="hero"><div class="wrap">
+  <div>
+    <h1>Culturally rooted support for immigrant women</h1>
+    <p>Services built for Somali and East African immigrant women and families in Minnesota, in Somali and English.</p>
+    <div class="btns"><a class="btn" href="#contact">Request services</a><a class="btn alt" href="#help">Get help now</a></div>
+  </div>
+  <svg class="scene" viewBox="0 0 600 500" role="img" aria-label="Illustration of women walking toward an open, lit doorway">
+      <defs>
+        <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffa24d"/><stop offset="1" stop-color="#ff7a1a"/></linearGradient>
+        <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6d6"/><stop offset="1" stop-color="#ffc56b"/></linearGradient>
+        <linearGradient id="g3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffd27a" stop-opacity=".75"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></linearGradient>
+      </defs>
+      <rect width="600" height="500" fill="url(#g1)"/>
+      <circle cx="470" cy="90" r="46" fill="#ffffff" opacity=".18"/><circle cx="470" cy="90" r="28" fill="#ffffff" opacity=".35"/>
+      <path d="M0 330 Q150 300 300 322 T600 310 V500 H0z" fill="#e0620a"/>
+      <path d="M0 380 Q200 350 380 372 T600 360 V500 H0z" fill="#b84c06"/>
+      <g>
+        <rect x="300" y="110" width="200" height="270" rx="8" fill="#1a1410"/>
+        <rect x="300" y="110" width="200" height="16" fill="#2c2119"/>
+        <path d="M330 380V200a70 70 0 0 1 140 0v180z" fill="#000"/>
+        <path d="M342 380V204a58 58 0 0 1 116 0v176z" fill="url(#g2)"/>
+        <path d="M342 380V204a58 58 0 0 1 22-45v221z" fill="#ff6a4d"/>
+        <path d="M400 380 L560 480 L150 480 L342 380z" fill="url(#g3)"/>
+        <path d="M400 146 l5 10 11 1.6-8 7.8 1.9 11-9.9-5.2-9.9 5.2 1.9-11-8-7.8 11-1.6z" fill="#ff6a4d"/>
+      </g>
+      <g id="w">
+        <ellipse cx="0" cy="96" rx="30" ry="6" fill="#5a2400" opacity=".35"/>
+        <path d="M-24 92 Q-26 40 0 30 Q26 40 24 92z" fill="var(--wc,#ff6a4d)"/>
+        <path d="M-16 34 Q0 2 16 34 Q14 44 0 46 Q-14 44 -16 34z" fill="var(--hc,#111111)"/>
+        <circle cx="0" cy="24" r="10" fill="#8a5a3c"/>
+        <path d="M-13 22 Q0 -2 13 22 Q12 10 0 8 Q-12 10 -13 22z" fill="var(--hc,#111111)"/>
+      </g>
+      <use href="#w" transform="translate(150 300) scale(1.25)" style="--wc:#ffffff;--hc:#ff6a4d"/>
+      <use href="#w" transform="translate(222 312) scale(1.05)" style="--wc:#ffc56b;--hc:#111111"/>
+      <use href="#w" transform="translate(86 318) scale(.95)" style="--wc:#ff6a4d;--hc:#ffffff"/>
+      <g transform="translate(262 352) scale(.62)"><use href="#w" style="--wc:#ffffff;--hc:#111111"/></g>
+    </svg>
+</div></div>
+<div class="pillars">
+  <div><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="11" r="6" fill="#111"/><path d="M6 31c0-7 5-11 11-11s11 4 11 11z" fill="#111"/></svg>Women<br>led</div>
+  <div><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="14" fill="none" stroke="#111" stroke-width="3"/><path d="M3 17h28M17 3c5 5 5 23 0 28M17 3c-5 5-5 23 0 28" fill="none" stroke="#111" stroke-width="2.5"/></svg>Culturally<br>responsive</div>
+  <div><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 3l11 4v9c0 8-5 13-11 15C11 29 6 24 6 16V7z" fill="#111"/><path d="M12 17l4 4 7-8" fill="none" stroke="#ff7a1a" stroke-width="3"/></svg>Court-certified<br>neutrals</div>
+</div>
+
+<div class="story">
+  <div class="dark">
+    <h2>We believe every woman deserves a clear path to help.</h2>
+    <p>Many immigrant women in Minnesota face language barriers, unfamiliar systems and paperwork, and services that were not designed with their culture or faith in mind.</p>
+    <p>One-size-fits-all programs often miss the women who need them most. Families go without help they qualify for, and conflicts that could be resolved end up in court.</p>
+  </div>
+  <div class="lite">
+    <h3>That's where IWR comes in.</h3>
+    <p>Nimo Abdi founded Immigrant Women Resources in 2024, after working with immigrant families since 2006. Our staff speak Somali and English, share the backgrounds of the women we serve, and know how to help in culturally responsive ways.</p>
+    <p><a class="btn" href="#contact">Request services</a></p>
   </div>
 </div>
 
-<header class="nav">
-  <div class="wrap">
-    <a class="brand" href="#top" aria-label="Immigrant Women Resources Organization, home"><svg class="logo-svg" role="img" aria-label="Immigrant Women Resources Organization" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120">
-  <g transform="translate(6 10)">
-    <path d="M50 50 C40 20 12 12 9 33 C7 50 30 57 50 54 Z" fill="#E8A317"/>
-    <path d="M50 50 C60 20 88 12 91 33 C93 50 70 57 50 54 Z" fill="#E8A317"/>
-    <path d="M50 56 C33 57 16 67 22 81 C28 92 46 80 50 60 Z" fill="#2E7D6B"/>
-    <path d="M50 56 C67 57 84 67 78 81 C72 92 54 80 50 60 Z" fill="#2E7D6B"/>
-    <g stroke="#FFFFFF" stroke-width="1.6" fill="none" stroke-linecap="round" opacity=".85">
-      <path d="M47 50 C38 40 26 32 16 31"/><path d="M53 50 C62 40 74 32 84 31"/>
-      <path d="M47 59 C40 66 33 72 28 79"/><path d="M53 59 C60 66 67 72 72 79"/>
-    </g>
-    <circle cx="50" cy="35" r="5.2" fill="#241F45"/>
-    <path d="M50 42 C46.5 42 45.5 50 46.4 60 L43 83 Q50 86.5 57 83 L53.6 60 C54.5 50 53.5 42 50 42 Z" fill="#241F45"/>
-    <path d="M48 30.5 C46 24 42 20 38 19" stroke="#241F45" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-    <path d="M52 30.5 C54 24 58 20 62 19" stroke="#241F45" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-  </g>
-  <text x="122" y="56" font-family="'Bricolage Grotesque','Avenir Next','Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="700" fill="#241F45" letter-spacing="-0.5">Immigrant Women</text>
-  <text x="123" y="88" font-family="'Avenir Next','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="600" fill="#2E7D6B" letter-spacing="3.2">RESOURCES ORGANIZATION</text>
-</svg></a>
-    <nav aria-label="Main">
-      <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Open menu">☰</button>
-      <ul id="menu">
-        <li><a href="#services">Services</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#programs">Programs</a></li>
-        <li><a href="#involved">Get Involved</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li><a class="btn btn-gold" href="#donate">Donate</a></li>
-      </ul>
-    </nav>
+<div class="band"><div class="wrap whohelp">
+  <h2>Who do we help?</h2>
+  <ul class="help3">
+    <li>We support immigrant and refugee women and their families, especially in Somali and East African communities</li>
+    <li>We partner with agencies, courts and funders working with East African communities</li>
+    <li>We build bridges between the wider Minnesota community and our East African neighbors</li>
+  </ul>
+</div></div>
+
+<div class="band" style="background:var(--sky)"><div class="wrap">
+  <h2>Services</h2>
+  <div class="scards" id="quick"></div>
+</div></div>
+
+<div class="band"><div class="wrap" style="text-align:center">
+  <h2>Partners and funders</h2>
+  <div class="partners"><span>City of Minneapolis</span><span>Hennepin County</span></div>
+</div></div>
+
+<div class="band" style="background:var(--sky)"><div class="wrap">
+  <h2>Immigrant women face many obstacles to getting help</h2>
+  <div class="versus">
+    <div class="bad"><ul>
+      <li>Language barriers</li><li>Confusing systems and paperwork</li><li>Fear about immigration status</li><li>Unsafe situations at home</li><li>Isolation from family and community</li><li>Lack of resources</li></ul></div>
+    <div class="good"><h3>A better path is possible</h3><ul>
+      <li>Feeling heard and understood</li><li>Safer homes and families</li><li>Conflicts resolved outside court</li><li>Steady income and digital skills</li><li>Confidence using services</li><li>Stronger, healthier communities</li></ul></div>
   </div>
-</header>
+  <p style="margin-top:20px"><a class="btn" href="#contact">Request services</a></p>
+</div></div>
 
-<main id="main">
-  <!-- HERO -->
-  <section class="hero" id="top">
-    <div class="wrap">
-      <div>
-        <span class="eyebrow">A Minneapolis nonprofit, by and for our community</span>
-        <h1>New home. <br>New start. <em>You're not alone.</em></h1>
-        <p class="lead">Immigrant Women Resources improves the lives of immigrant women in Minnesota through programs that promote economic development, education, health, human services and self-sufficiency.</p>
-        <div class="ctas">
-          <a class="btn btn-teal" href="#contact">Get help today →</a>
-          <a class="btn btn-ghost" href="#involved">Volunteer with us</a>
-        </div>
-        <p class="hero-note"><span class="dot" aria-hidden="true"></span>Led by immigrant women with decades of experience serving Minnesota communities.</p>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="blob"></div>
-        <svg class="hero-mark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <path d="M50 50 C40 20 12 12 9 33 C7 50 30 57 50 54 Z" fill="#E8A317"/>
-  <path d="M50 50 C60 20 88 12 91 33 C93 50 70 57 50 54 Z" fill="#E8A317"/>
-  <path d="M50 56 C33 57 16 67 22 81 C28 92 46 80 50 60 Z" fill="#2E7D6B"/>
-  <path d="M50 56 C67 57 84 67 78 81 C72 92 54 80 50 60 Z" fill="#2E7D6B"/>
-  <g stroke="#FFFFFF" stroke-width="1.6" fill="none" stroke-linecap="round" opacity=".85">
-    <path d="M47 50 C38 40 26 32 16 31"/><path d="M53 50 C62 40 74 32 84 31"/>
-    <path d="M47 59 C40 66 33 72 28 79"/><path d="M53 59 C60 66 67 72 72 79"/>
-  </g>
-  <circle cx="50" cy="35" r="5.2" fill="#241F45"/>
-  <path d="M50 42 C46.5 42 45.5 50 46.4 60 L43 83 Q50 86.5 57 83 L53.6 60 C54.5 50 53.5 42 50 42 Z" fill="#241F45"/>
-  <path d="M48 30.5 C46 24 42 20 38 19" stroke="#241F45" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-  <path d="M52 30.5 C54 24 58 20 62 19" stroke="#241F45" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-</svg>
-      </div>
-    </div>
-  </section>
-
-  <!-- STATS -->
-  <div class="stats" aria-label="About IWR at a glance">
-    <div class="wrap">
-      <div class="stat"><b>501(c)(3)</b><span>registered nonprofit</span></div>
-      <div class="stat"><b>Immigrant</b><span>women-led leadership, staff &amp; volunteers</span></div>
-      <div class="stat"><b>Decades</b><span>of experience serving Minnesotans</span></div>
-      <div class="stat"><b>Hennepin</b><span>County community engagement roster</span></div>
-    </div>
+<div class="band"><div class="wrap">
+  <h2 style="text-align:center">How it works</h2>
+  <div class="how">
+    <div><b>1</b><h3>Reach out</h3><p>Call (612) 473-3785, email or walk in to our Minneapolis office.</p></div>
+    <div><b>2</b><h3>Make a plan</h3><p>Meet privately with an advocate who speaks your language.</p></div>
+    <div><b>3</b><h3>Get connected</h3><p>We connect you to services and stay with you as things get more stable.</p></div>
   </div>
+</div></div>
 
-  <!-- SERVICES -->
-  <section id="services">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">What we do</span>
-        <h2>Programs that open doors</h2>
-        <p>Our innovative programs and initiatives promote economic development, education, health, human services and self-sufficiency for immigrant women across Minnesota.</p>
-      </div>
-      <div class="grid-3">
-        <article class="card">
-          <div class="icon g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
-          <h3>Economic Development</h3>
-          <p>Job readiness, career pathways and small-business support that help women build income, assets and financial independence.</p>
-        </article>
-        <article class="card">
-          <div class="icon t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
-          <h3>Education</h3>
-          <p>English language learning, digital literacy and skill-building workshops that give women the tools and confidence to thrive.</p>
-        </article>
-        <article class="card">
-          <div class="icon g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></div>
-          <h3>Health &amp; Wellbeing</h3>
-          <p>Help navigating health coverage and care, plus culturally grounded wellness and support for women and their families.</p>
-        </article>
-        <article class="card">
-          <div class="icon t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></div>
-          <h3>Human Services</h3>
-          <p>Connections to housing, public benefits and other critical social services, with staff who speak your language and understand your culture.</p>
-        </article>
-        <article class="card">
-          <div class="icon g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><circle cx="18" cy="9" r="2.5"/><path d="M16 21v-1.5a3 3 0 0 1 3-3h1"/></svg></div>
-          <h3>Senior Women &amp; Intergenerational</h3>
-          <p>Our team brings deep expertise in senior services. We help older women stay supported and connected, and we bring generations together as partners in our community.</p>
-        </article>
-        <article class="card">
-          <div class="icon t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg></div>
-          <h3>Advocacy</h3>
-          <p>We advocate for the rights and needs of immigrant women, influencing policy and driving positive change at the local and state levels.</p>
-        </article>
-      </div>
+<div class="band ctaband"><div class="wrap"><h2>Let us help you take the next step</h2><a class="btn" href="#contact">Request services</a></div></div>
+
+<div class="band"><div class="wrap prov">
+  <div><h2>Are you an agency, court or funder?</h2><p>Partner with us to better serve the communities we care about.</p><p><a class="btn" href="#partners">Partner with us</a></p></div>
+  <div><p style="font-weight:700;margin-bottom:8px">We work with:</p><ul>
+    <li>State, county and city governments</li><li>Minnesota courts and attorneys</li><li>Housing providers and landlords</li><li>Nonprofits</li><li>Healthcare providers</li><li>Schools</li><li>Employers</li><li>Funders and foundations</li></ul></div>
+</div></div>
+</section>
+
+<!-- ABOUT -->
+<section class="view" id="v-about">
+<style>
+.pagehead{background:var(--blue);color:var(--on)}.pagehead p{color:#2a1608;font-size:18px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.vals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.vals div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}.vals b{color:var(--blue);display:block;font-size:19px}
+.quote{border-left:4px solid var(--coral);padding:4px 0 4px 18px;font-size:20px}
+@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="band pagehead"><div class="wrap"><h1>About IWR</h1><p>A women-led organization serving immigrant and refugee women and their families in Minnesota.</p></div></div>
+<figure style="margin:0;background:#000"><img src="women.svg" alt="Illustration of four East African women standing together: Ethiopian, Kenyan, Somali and Eritrean, each in traditional dress" width="800" height="440" style="display:block;width:100%;max-width:1240px;height:auto;margin:0 auto"><figcaption style="text-align:center;padding:10px 16px;font-size:15px;color:var(--soft)">Ethiopian, Kenyan, Somali and Eritrean women: some of the communities IWR serves.</figcaption></figure>
+<div class="band"><div class="wrap two">
+  <div><h2>Our mission</h2><p class="quote">The mission of Immigrant Women Resources is to improve the lives of immigrant women in Minnesota through innovative programs and initiatives that promote economic development, education, health, human services and self-sufficiency.</p></div>
+  <div><h2>Our vision</h2><p class="quote">We aim to empower immigrant women in Minnesota to achieve their full potential, irrespective of their background or circumstances.</p></div>
+</div></div>
+<div class="band" style="background:var(--sky)"><div class="wrap">
+  <h2>Our values</h2><p>We are committed to the following core values:</p>
+  <div class="vals">
+    <div><b>Inclusivity</b>We celebrate diversity and strive to create an inclusive environment where all women feel valued and respected.</div>
+    <div><b>Empowerment</b>We believe in the power of education and support to transform lives, and we aim to provide resources that enable women to gain independence and confidence.</div>
+    <div><b>Collaboration</b>We foster partnerships with community organizations, businesses, and individuals to amplify our impact and create a network of support.</div>
+    <div><b>Integrity</b>We adhere to the highest ethical standards, ensuring transparency, accountability, and trust in all our actions.</div>
+    <div><b>Advocacy</b>We are dedicated to advocating for the rights and needs of immigrant women, influencing policy, and driving positive change at local and state levels.</div>
+  </div>
+</div></div>
+<div class="band"><div class="wrap two">
+  <div><h2>Who we serve</h2><p>We serve immigrant and refugee women and their families across <span class="todo">service area</span>, including <span class="todo">communities served</span>. You do not need to be a citizen or have a certain immigration status to get help. Men and children are welcome when they come with a woman we serve or need a referral.</p></div>
+  <div><h2>Our story</h2><img src="nimo-abdi.jpg" alt="Nimo Abdi, founder" width="480" height="480" style="width:120px;height:120px;border-radius:50%;object-fit:cover;float:right;margin:0 0 12px 16px;border:4px solid var(--blue)"><p>IWR was founded in 2024 by Nimo Abdi, who has worked with immigrant families since 2006, including years as a waiver case manager at Hennepin County. She built IWR because she knew how hard it is to find help in a new country without the language, the connections or someone you trust.</p><h3>Our team</h3><p><span class="todo">Staff and board names, roles and languages</span></p></div>
+</div></div>
+</section>
+
+<!-- SERVICES -->
+<section class="view" id="v-services">
+<style>
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
+.svc article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column}
+.svc article h3{color:var(--blue)}.svc ul{padding-left:20px;margin:0 0 1em}.svc li{margin:3px 0}
+.svc .btn{margin-top:auto;align-self:flex-start;min-height:44px;font-size:15px}
+.tag{display:inline-block;background:var(--sky);color:var(--blue);border-radius:999px;padding:2px 10px;font-size:13px;margin-bottom:8px}
+</style>
+<div class="band pagehead"><div class="wrap"><h1>Our services</h1><p>You can come to IWR for one thing or for many. An advocate will meet with you, listen to what you need, and help you make a plan. All services are free and confidential.</p></div></div>
+<div class="band"><div class="wrap"><div class="svc" id="svc"></div></div></div>
+</section>
+
+<!-- MEDIATION -->
+<section class="view" id="v-mediation">
+<style>
+.ctx{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;margin:18px 0}
+.ctx div{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--bg)}.ctx b{display:block;color:var(--blue)}
+.ene{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px}
+.ene div{background:var(--blue);color:var(--on);border-radius:18px;padding:22px}.ene b{font-size:21px;display:block;margin-bottom:6px}
+.safe{background:var(--coral);color:#1a0d08;border-radius:18px;padding:22px;margin-top:8px}
+.badge{display:inline-flex;gap:8px;align-items:center;background:var(--on);color:#ff9a4d;border-radius:999px;padding:6px 14px;font-weight:500;font-size:15px;margin:4px 6px 0 0}
+@media(max-width:700px){.ene{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="band pagehead"><div class="wrap">
+  <h1>Mediation and conflict resolution</h1>
+  <p>Not every conflict needs to go to court. IWR mediators help people talk through disagreements and reach their own agreements, with respect for culture, faith and family. Mediation is voluntary, confidential, and usually faster and less costly than court.</p>
+  <span class="badge">Court-certified Rule 114 Qualified Neutrals</span><span class="badge">Approved SENE and FENE providers</span><span class="badge">Somali and English</span>
+</div></div>
+<div class="band" style="background:var(--sky)"><div class="wrap">
+  <h2>Where we can help</h2>
+  <p>IWR has Qualified Neutrals according to Rule 114 ready to help facilitate this outcome in the following contexts:</p>
+  <div class="ctx" id="ctx"></div>
+  <p>Our mediators speak Somali and English and understand the values of the communities we serve. IWR mediators are court-certified Rule 114 qualified neutrals, listed on the Minnesota Judicial Branch roster. You can ask for a woman mediator.</p>
+</div></div>
+<div class="band"><div class="wrap">
+  <h2>Early Neutral Evaluators for the Minnesota court system</h2>
+  <p>IWR neutrals are court-certified and listed on the Minnesota Judicial Branch Rule 114 roster as approved SENE and FENE providers, offering Early Neutral Evaluation, a voluntary, confidential process used in Minnesota family courts to help parents and spouses settle early, without a long and costly court fight.</p>
+  <p>Minnesota court rules require most family cases in district court to try an alternative dispute resolution process, and Early Neutral Evaluation is one of the main options. IWR evaluators work with Minnesota district family courts, attorneys and families to provide ENE in <span class="todo">judicial districts or counties served</span>.</p>
+  <div class="ene">
+    <div><b>Social Early Neutral Evaluation (SENE)</b>For custody and parenting time. Trained evaluators listen to both sides and give an honest view of how a court might see the case, so parents can agree on a parenting plan that works for their children.</div>
+    <div><b>Financial Early Neutral Evaluation (FENE)</b>For money matters such as child support, spousal maintenance, and dividing property and debts.</div>
+  </div>
+  <p style="margin-top:16px">We offer ENE in Somali and English, with understanding of Somali family values and Islamic traditions around marriage and divorce. Ask your court about using an IWR neutral for your ENE.</p>
+  <div class="safe"><b>Your safety comes first.</b> Before any family mediation, we meet with each person separately and privately to screen for domestic violence and other safety concerns. If mediation is not safe for you, we will not go ahead, and an advocate will help you with other options, including legal help and protection orders.</div>
+  <p style="margin-top:20px"><a class="btn" href="#contact">Request mediation</a></p>
+</div></div>
+</section>
+
+<!-- HELP -->
+<section class="view" id="v-help">
+<style>
+.lines{display:grid;gap:10px;margin:16px 0 28px}
+.line{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;align-items:center;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--coral);border-radius:14px;padding:14px 18px}
+.line b{font-size:18px}.line .ph{font-weight:700;font-size:19px;white-space:nowrap;color:var(--blue)}.line small{color:var(--soft);font-size:14px;display:block}
+.steps{counter-reset:s;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.steps li{counter-increment:s;background:var(--sky);border-radius:16px;padding:18px}.steps li::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--blue);color:var(--on);font-weight:700;margin-bottom:10px}
+@media(max-width:560px){.line{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="band" style="background:var(--coral);color:#1a0d08"><div class="wrap"><h1>Get help now</h1><p style="font-size:19px"><b>If you are in danger right now, call 911.</b> You can ask for an interpreter.</p></div></div>
+<div class="band"><div class="wrap">
+  <h2>24/7 crisis lines</h2>
+  <div class="lines" id="lines"></div>
+  <h2>What happens when you contact IWR</h2>
+  <ol class="steps">
+    <li>You call, text or walk in. You can ask for a woman advocate who speaks your language.</li>
+    <li>We talk privately about what is happening and what you need. You share only what you want to share.</li>
+    <li>Together we make a plan, which might include safety, housing, legal help, health or money.</li>
+    <li>We connect you to services and stay in touch until things are more stable.</li>
+  </ol>
+</div></div>
+<div class="band" style="background:var(--sky)"><div class="wrap">
+  <h2>Your rights</h2>
+  <ul style="padding-left:20px;max-width:70ch">
+    <li>Our help is free and confidential.</li>
+    <li>You do not need papers or a certain immigration status to ask for help.</li>
+    <li>In Minnesota, you have the right to an interpreter in court and at many government offices.</li>
+    <li>Survivors of abuse or crime may qualify for immigration protections that do not depend on the abuser.</li>
+    <li>You decide what happens next. We will never force you to leave a relationship or report to the police.</li>
+  </ul>
+</div></div>
+</section>
+
+<!-- RESOURCES -->
+<section class="view" id="v-resources">
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
+.filters button{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:var(--on)}
+.tbl{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:500;color:var(--soft)}td b{color:var(--ink)}.nw{white-space:nowrap}
+@media(max-width:700px){.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0;display:grid;grid-template-columns:7em minmax(0,1fr);gap:8px}.stack td::before{content:attr(data-l);color:var(--soft);font-size:13px}}
+</style>
+<div class="band pagehead"><div class="wrap"><h1>Minnesota resources for immigrant women</h1><p>IWR works alongside many trusted organizations. If you need something we do not offer, or want help in another part of Minnesota, these partners can help. Not sure where to start? Call us and we will connect you.</p></div></div>
+<div class="band"><div class="wrap">
+  <div class="filters" id="filters" role="group" aria-label="Filter by need"></div>
+  <div class="tbl"><table class="stack"><thead><tr><th>Need</th><th>Organization</th><th>Contact</th><th>Notes</th></tr></thead><tbody id="res"></tbody></table></div>
+  <h3 style="margin-top:28px">Grants and support for women's organizations</h3>
+  <p>The Women's Foundation of Minnesota funds community organizations working on women's safety, economic justice, health and leadership, including an Immigrant Rapid Response Fund. See <a href="https://www.wfmn.org/" rel="noopener">wfmn.org</a>.</p>
+</div></div>
+</section>
+
+<!-- FUNDERS AND PARTNERS -->
+<section class="view" id="v-partners">
+<style>
+.fp-hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,48px);align-items:center}
+.fp-hero .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.fp-hero .btn{background:var(--on);color:#ff9a4d}.fp-hero .btn.alt{color:var(--on);box-shadow:inset 0 0 0 2px #11111199;background:transparent}
+.phbox{border:2px dashed #11111180;border-radius:18px;aspect-ratio:4/3;display:grid;place-items:center;text-align:center;padding:20px;font-size:15px;color:#2a1608}
+.lead{font-size:clamp(24px,3vw,34px);font-weight:500;line-height:1.2;max-width:28ch;margin-bottom:18px}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.checks{list-style:none;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 28px}
+.checks li{padding-left:32px;position:relative}.checks li::before{content:"";position:absolute;left:0;top:4px;width:20px;height:20px;border-radius:50%;background:var(--blue)}
+.checks li::after{content:"";position:absolute;left:6px;top:8px;width:8px;height:5px;border:solid var(--on);border-width:0 0 2px 2px;transform:rotate(-45deg)}
+.rec{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,4vw,48px);align-items:start}
+.founder{background:var(--blue);color:var(--on);border-radius:18px;padding:24px;display:grid;gap:14px;justify-items:start}
+.headshot{width:min(220px,70%);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;border:5px solid var(--on);box-shadow:0 0 0 4px #fff}
+.facts{list-style:none;padding:0;margin:0}.facts li{border-bottom:1px solid var(--line);padding:14px 0}.facts b{display:block;font-size:18px}.facts span{color:var(--soft);font-size:15px}
+.funders{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 4px}.funders span{border:2px solid var(--line);border-radius:12px;padding:10px 16px;font-weight:500;background:var(--bg)}
+.runs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:r}
+.runs div{background:var(--bg);border-radius:18px;padding:22px;counter-increment:r}.runs div::before{content:counter(r);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--blue);color:var(--on);font-weight:700;margin-bottom:12px}.runs b{display:block;font-size:19px;margin-bottom:4px}
+.start ol{padding-left:22px}.start li{margin-bottom:12px}
+.phone{font-size:clamp(26px,3vw,34px);font-weight:700;white-space:nowrap;color:var(--blue);display:block;margin:12px 0 4px;text-decoration:none}
+.without li{margin-bottom:8px}
+.del{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.del div{border-radius:18px;padding:24px}.del div:first-child{background:var(--sky)}.del div:last-child{background:var(--card);border:1px solid var(--line)}.del ul{padding-left:20px;margin:0}.del li{margin-bottom:8px}
+.cta{background:var(--blue);color:var(--on)}.cta .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:24px;align-items:center}
+.cta .mail{font-size:clamp(22px,2.6vw,30px);font-weight:700;color:var(--on);display:block;margin-bottom:12px;overflow-wrap:anywhere}
+.cta .btn{background:var(--on);color:#ff9a4d}
+@media(max-width:760px){.fp-hero .wrap,.duo,.checks,.rec,.runs,.del,.cta .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="band pagehead fp-hero"><div class="wrap">
+  <div>
+    <h1>A community partner for programs that serve East African women.</h1>
+    <p>Immigrant Women Resources partners with agencies and funders as a community organization run by East African immigrant women, from the community your program is meant to serve.</p>
+    <div class="btns"><a class="btn" href="mailto:info@iwrmn.org">Email us</a><a class="btn alt" href="#how-we-work">See how we work</a></div>
+  </div>
+  <div class="phbox">Photo to add: IWR staff with a group of women at a community workshop</div>
+</div></div>
+
+<div class="band" style="background:var(--sky)"><div class="wrap">
+  <p class="lead">Most agencies aren't set up with the language, cultural understanding, or community trust it takes to reach East African families.</p>
+  <div class="duo"><p>IWR staff have built trusting relationships over decades to reach families who need services.</p><p>A public service only works when every community can reach it.</p></div>
+</div></div>
+
+<div class="band"><div class="wrap duo">
+  <h2>We understand your job.</h2>
+  <p style="font-size:18px">We understand that you carry a mandate to serve every community you're responsible for, with a budget you have to account for and a staff that can only stretch so far.</p>
+</div></div>
+
+<div class="band" style="background:var(--sky)"><div class="wrap">
+  <h2>What you get with IWR</h2>
+  <ul class="checks">
+    <li>Services delivered in the families' own languages, by staff who share their background</li>
+    <li>In-person help for women with applications, government appointments, and next steps</li>
+    <li>Deliverables agreed with you at the start and tracked throughout the grant or contract</li>
+    <li>Reports on your schedule, whether monthly or quarterly</li>
+    <li>Finances overseen by a CPA</li>
+    <li>Referrals to other providers when a family needs something outside the program</li>
+  </ul>
+</div></div>
+
+<div class="band"><div class="wrap">
+  <h2>Our track record</h2>
+  <div class="rec">
+    <div class="founder">
+      <img class="headshot" src="nimo-abdi.jpg" alt="Nimo Abdi, founder of Immigrant Women Resources" width="480" height="480">
+      <div><b style="font-size:21px">Nimo Abdi</b><br>Founder, Immigrant Women Resources</div>
     </div>
-  </section>
+    <ul class="facts">
+      <li><b>Funded by the City of Minneapolis and Hennepin County to do community outreach and education</b><div class="funders"><span>City of Minneapolis</span><span>Hennepin County</span></div><span>Funder logos to add</span></li>
+      <li><b>Awarded <span class="todo">grant name and amount</span></b><span>Environmental education grant to work with Somali women</span></li>
+      <li><b>Founded in 2024 as a Minnesota nonprofit</b><span><span class="todo">501(c)(3) status</span></span></li>
+      <li><b>Working with immigrant families since 2006</b><span>Our founder, Nimo Abdi</span></li>
+      <li><b>Former <span class="todo">CADI</span> waiver case manager, Hennepin County</b><span>Years inside the county system her clients now use</span></li>
+      <li><b>BS in family social science and MPH, University of Minnesota</b></li>
+      <li><b><span class="todo">Reference: a funder or partner contact, name and organization</span></b></li>
+    </ul>
+  </div>
+</div></div>
 
-  <!-- ABOUT -->
-  <section class="about" id="about">
-    <div class="wrap">
-      <div class="split" style="align-items:start">
-        <div>
-          <span class="eyebrow">Who we are</span>
-          <h2 style="font-size:clamp(2rem,4vw,2.8rem);margin:10px 0 18px">Led by immigrant women. Rooted in Minnesota.</h2>
-          <p style="color:var(--ink-2);margin-bottom:16px">Immigrant Women Resources (IWR) is a new and emerging 501(c)(3) organization. Our leadership, staff and volunteers are immigrant women with decades of experience serving residents of Minneapolis and communities throughout Minnesota with a wide range of critical social services, and with special expertise in senior services.</p>
-          <p style="color:var(--ink-2)">IWR is on the community engagement roster for Hennepin County. We believe fully in the importance of intergenerational communities and see senior women as integral partners in our mission and vision.</p>
-        </div>
-        <div class="mv">
-          <div class="mv-card">
-            <span class="eyebrow">Our mission</span>
-            <p>To improve the lives of immigrant women in Minnesota through innovative programs and initiatives that promote economic development, education, health, human services and self-sufficiency.</p>
-          </div>
-          <div class="mv-card vision">
-            <span class="eyebrow">Our vision</span>
-            <p>To empower immigrant women in Minnesota to achieve their full potential, whatever their background or circumstances.</p>
-          </div>
-        </div>
-      </div>
+<div class="band" style="background:var(--sky)" id="how-we-work"><div class="wrap">
+  <h2>How each program runs</h2>
+  <div class="runs">
+    <div><b>Plan together</b>We start from your program's goals and the families you need to reach.</div>
+    <div><b>Reach the families</b>We connect with women through the community networks we're part of and bring them into the program.</div>
+    <div><b>Show the results</b>We track every deliverable and walk you through the numbers at each reporting point.</div>
+  </div>
+</div></div>
 
-      <h3 class="values-title">Our core values</h3>
-      <div class="values-grid">
-        <div class="value"><span class="num">01</span><h4>Inclusivity</h4><p>We celebrate diversity and strive to create an inclusive environment where all women feel valued and respected.</p></div>
-        <div class="value"><span class="num">02</span><h4>Empowerment</h4><p>We believe in the power of education and support to transform lives, and we aim to provide resources that help women gain independence and confidence.</p></div>
-        <div class="value"><span class="num">03</span><h4>Collaboration</h4><p>We build partnerships with community organizations, businesses and individuals to amplify our impact and create a network of support.</p></div>
-        <div class="value"><span class="num">04</span><h4>Integrity</h4><p>We hold ourselves to the highest ethical standards, ensuring transparency, accountability and trust in everything we do.</p></div>
-        <div class="value"><span class="num">05</span><h4>Advocacy</h4><p>We are dedicated to advocating for the rights and needs of immigrant women, influencing policy and driving positive change at local and state levels.</p></div>
-      </div>
-    </div>
-  </section>
+<div class="band start"><div class="wrap duo">
+  <div>
+    <h2>Starting a partnership begins with a phone call or an email.</h2>
+    <a class="phone" href="tel:6124733785">Phone: (612) 473-3785</a>
+    <p><a class="btn" href="mailto:info@iwrmn.org">Email us</a></p>
+  </div>
+  <ol>
+    <li><b>Call or email us.</b> Tell us about your program, RFP, or funding opportunity.</li>
+    <li><b>Meet with us.</b> We'll set up a time to talk through the families you want to reach and what a successful program looks like.</li>
+    <li><b>Share your requirements.</b> Send us your deliverables and reporting requirements so we can build our plan around them.</li>
+  </ol>
+</div></div>
 
-  <!-- PROGRAMS -->
-  <section id="programs">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Upcoming programs</span>
-        <h2>Come as you are. Bring a friend.</h2>
-        <p>Classes and gatherings are held at our community center unless noted. Childcare and interpretation are available for every event.</p>
-      </div>
-      <div class="events">
-        <article class="event">
-          <div class="date"><span>Dec</span><b>3</b></div>
-          <div><h3>Know Your Rights Workshop</h3><p>Wednesday · 6:00–7:30pm · With volunteer immigration attorneys</p></div>
-          <span class="tag free">Free</span>
-        </article>
-        <article class="event">
-          <div class="date"><span>Dec</span><b>5</b></div>
-          <div><h3>Winter Coat & Family Supply Drive</h3><p>Friday · 10am–2pm · Pick-up for registered families</p></div>
-          <span class="tag free">Free</span>
-        </article>
-        <article class="event">
-          <div class="date"><span>Dec</span><b>9</b></div>
-          <div><h3>Women in Business: Getting Your First License</h3><p>Tuesday · 5:30–7:00pm · Micro-grant applications open</p></div>
-          <span class="tag">Registration</span>
-        </article>
-        <article class="event">
-          <div class="date"><span>Jan</span><b>12</b></div>
-          <div><h3>New ESL Session Begins</h3><p>Mon & Thu mornings or Tue evenings · Placement test on arrival</p></div>
-          <span class="tag">Enroll now</span>
-        </article>
-      </div>
-    </div>
-  </section>
+<div class="band" style="background:var(--sky)"><div class="wrap">
+  <h2>When the partner isn't from the community</h2>
+  <ul class="checks without" style="list-style:disc;padding-left:20px">
+    <li style="padding-left:0">The application is strong, but the organization behind it has no ties to the families it promises to reach.</li>
+    <li style="padding-left:0">Services run through interpreters, delivered by staff who haven't lived the families' experience.</li>
+    <li style="padding-left:0">Deliverables are vague at the start and hard to report on at the end.</li>
+    <li style="padding-left:0">Funding goes out, and East African families don't receive the benefits.</li>
+  </ul>
+</div></div>
 
-  <!-- GET INVOLVED -->
-  <section class="involve" id="involved" style="background:var(--gold-soft)">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Get involved</span>
-        <h2>Our community is built by neighbors</h2>
-        <p>Whether you have an hour a week or a skill to share, there's a place for you here.</p>
-      </div>
-      <div class="grid-3">
-        <article class="card">
-          <div class="icon t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-          <h3>Volunteer</h3>
-          <p>Tutor English, interpret, mentor a job seeker, help in the pantry or watch little ones during class. Orientation is held monthly.</p>
-          <a class="btn btn-teal" href="#contact" data-topic="Volunteering">Sign up to volunteer</a>
-        </article>
-        <article class="card">
-          <div class="icon g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v10H4V12"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></div>
-          <h3>Partner or Donate Goods</h3>
-          <p>Businesses, faith groups and schools can host drives, offer internships, or sponsor a class cohort. We gladly accept new coats, diapers and hygiene kits.</p>
-          <a class="btn btn-ghost" href="#contact" data-topic="Partnership">Become a partner</a>
-        </article>
-        <article class="card donate-card" id="donate">
-          <h3 style="font-size:1.5rem">Give today</h3>
-          <p>100% of individual gifts go directly to programs for women and their families.</p>
-          <div class="amounts" role="group" aria-label="Donation amount">
-            <button data-amt="25" data-impact="$25 provides a month of ESL books and supplies for one woman.">$25</button>
-            <button data-amt="50" aria-pressed="true" data-impact="$50 covers childcare so a mother can attend a full week of classes.">$50</button>
-            <button data-amt="100" data-impact="$100 funds a consultation with an immigration attorney.">$100</button>
-            <button data-amt="250" data-impact="$250 helps a woman launch her small business with a micro-grant.">$250</button>
-          </div>
-          <p class="impact" aria-live="polite">$50 covers childcare so a mother can attend a full week of classes.</p>
-          <a class="btn btn-gold" href="#contact" data-topic="Donation" id="donate-btn">Donate $50 →</a>
-        </article>
-      </div>
-    </div>
-  </section>
+<div class="band"><div class="wrap">
+  <h2>What partnership with IWR delivers</h2>
+  <div class="del">
+    <div><h3>For your program</h3><ul>
+      <li>East African women and families enrolled and using its services</li>
+      <li>Deliverables tracked against the targets you agreed on at the start</li>
+      <li>Reports on your schedule that show what the funding delivered</li>
+      <li>Finances you can stand behind, overseen by a CPA</li>
+      <li>Families connected to the other services they need</li></ul></div>
+    <div><h3>For you</h3><ul>
+      <li>You're no longer uneasy about whether your partner can reach these families.</li>
+      <li>You're confident the money is reaching the families it was meant for.</li>
+      <li>You feel proud of a program that serves every community you're responsible for.</li>
+      <li>You feel relieved that a partner is doing the work your staff couldn't stretch to.</li>
+      <li>You see the reason you went into public service show up in real families' lives.</li></ul></div>
+  </div>
+</div></div>
 
-  <!-- CONTACT -->
-  <section class="contact" id="contact">
-    <div class="wrap split" style="align-items:start">
-      <div>
-        <span class="eyebrow">Reach out</span>
-        <h2 style="font-size:clamp(2rem,4vw,2.8rem);margin:10px 0 14px">We're here to help</h2>
-        <p style="color:var(--ink-2)">Call, stop by or send us a message. Tell us which language you prefer and someone who speaks it will get back to you within one business day.</p>
-        <ul class="info-list">
-          <li><div class="icon t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><b>Visit</b><span><a href="https://maps.google.com/?q=2727+E+26th+St+Suite+15+Minneapolis+MN+55406" target="_blank" rel="noopener">2727 E. 26TH ST, Suite 15<br>MINNEAPOLIS, MN 55406</a></span></div></li>
-          <li><div class="icon g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div><div><b>Phone &amp; Fax</b><span>Phone: <a href="tel:+16124733785">612-473-3785</a><br>Fax: 612-464-4347</span></div></li>
-          <li><div class="icon t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg></div><div><b>Email</b><span><a href="mailto:info@iwrmn.org">info@iwrmn.org</a></span></div></li>
-          <li><div class="icon g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div><div><b>Website</b><span><a href="https://www.iwrmn.org" target="_blank" rel="noopener">WWW.IWRMN.ORG</a></span></div></li>
-          <li><div class="icon t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><div><b>Hours</b><span>Monday–Friday, 9am–5pm<br>Saturday &amp; Sunday: Closed</span></div></li>
-        </ul>
-      </div>
-      <form id="contact-form" novalidate>
-        <div class="row">
-          <label>Your name<input name="name" required autocomplete="name"></label>
-          <label>Preferred language
-            <select name="language">
-              <option>English</option><option>Español</option><option>Soomaali</option><option>العربية</option><option>Français</option><option>Other</option>
-            </select>
-          </label>
-        </div>
-        <div class="row">
-          <label>Phone or email<input name="contact" required></label>
-          <label>I'm reaching out about
-            <select name="topic" id="topic">
-              <option>Getting help</option><option>Volunteering</option><option>Partnership</option><option>Donation</option><option>Something else</option>
-            </select>
-          </label>
-        </div>
-        <label>Message (optional)<textarea name="message" placeholder="Tell us a little about what you need…"></textarea></label>
-        <button class="btn btn-teal" type="submit" style="justify-self:start">Send message</button>
-        <p class="form-ok" role="status">Thank you! A team member will reach out within one business day.</p>
-        <p class="fine">Your information stays private and is used only to respond to you.</p>
-      </form>
-    </div>
-  </section>
+<div class="band cta"><div class="wrap">
+  <div><h2>Tell us about your program.</h2><p style="color:#2a1608">Send us your RFP, grant, or program idea, and we'll set up a time to meet.</p></div>
+  <div><a class="mail" href="mailto:info@iwrmn.org">info@iwrmn.org</a><span style="display:block;margin-bottom:14px">Phone: (612) 473-3785<br>2727 E. 26th St, Suite 15, Minneapolis, MN 55406</span><a class="btn" href="mailto:info@iwrmn.org">Email us</a></div>
+</div></div>
+</section>
+
+<!-- GET INVOLVED -->
+<section class="view" id="v-get-involved">
+<style>
+.inv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.inv div{border-radius:18px;padding:22px;background:var(--card);border:1px solid var(--line)}.inv div:first-child{background:var(--blue);color:var(--on);border:0}.inv b{display:block;font-size:21px;margin-bottom:6px}
+</style>
+<div class="band pagehead"><div class="wrap"><h1>Get involved</h1><p>Every woman who walks through our door makes her community stronger. You can help.</p></div></div>
+<div class="band"><div class="wrap"><div class="inv">
+  <div><b>Volunteer</b>Interpret, drive women to appointments, help with events, mentor a young woman, or share your professional skills in law, health, finance, technology or job coaching.<p style="margin-top:14px"><a class="btn hot" href="#contact">Sign up to volunteer</a></p></div>
+  <div><b>Donate</b>Your gift provides groceries, emergency rent, safety planning and a caring advocate.<p style="margin-top:14px"><a class="btn" href="#contact">Donate</a></p></div>
+  <div><b>Partner with us</b>Clinics, legal providers, employers, courts, schools and faith communities: let's work together so immigrant women can find help through any door.<p style="margin-top:14px"><a class="btn alt" href="#contact">Become a partner</a></p></div>
+  <div><b>Stay connected</b>Sign up for our newsletter and follow IWR on social media for events, classes and news.<p style="margin-top:14px"><a class="btn alt" href="#contact">Join the newsletter</a></p></div>
+</div></div></div>
+</section>
+
+<!-- CONTACT -->
+<section class="view" id="v-contact">
+<style>
+.ct{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px)}
+.addr{background:var(--sky);border-radius:18px;padding:22px}.addr dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px}.addr dt{color:var(--soft)}.addr dd{margin:0}
+form{display:grid;gap:14px}label{font-weight:500;font-size:15px;display:block;margin-bottom:4px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:12px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.radios{display:flex;gap:18px}.radios label{display:flex;gap:8px;align-items:center;font-weight:400}.radios input{width:22px;height:22px}
+.ok{display:none;background:var(--card);border:2px solid var(--blue);border-radius:14px;padding:14px}
+@media(max-width:760px){.ct{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="band pagehead"><div class="wrap"><h1>Contact us</h1><p>Call, email or walk in. Tell us the safest way to reach you.</p></div></div>
+<div class="band"><div class="wrap ct">
+  <div class="addr">
+    <h2 style="font-size:26px">Immigrant Women Resources (IWR)</h2>
+    <dl>
+      <dt>Address:</dt><dd>2727 E. 26th St, Suite 15<br>Minneapolis, MN 55406<br><a href="https://www.google.com/maps/search/?api=1&query=2727+E+26th+St+Suite+15+Minneapolis+MN+55406" rel="noopener">Get directions</a></dd>
+      <dt>Phone:</dt><dd><a href="tel:6124733785">(612) 473-3785</a></dd>
+      <dt>Fax:</dt><dd>(612) 464-4347</dd>
+      <dt>Email:</dt><dd><a href="mailto:info@iwrmn.org">info@iwrmn.org</a></dd>
+      <dt>Website:</dt><dd><a href="https://www.iwrmn.org" rel="noopener">www.iwrmn.org</a></dd>
+      <dt>Hours:</dt><dd>Monday to Friday, 9am to 5pm, walk-ins welcome</dd>
+      <dt>Languages:</dt><dd>Somali and English</dd>
+    </dl>
+    <p style="margin-top:16px;font-size:15px">IWR is not an emergency service. If you are in danger, call 911.</p>
+  </div>
+  <form id="f" novalidate>
+    <div><label for="f-name">Name (optional)</label><input id="f-name" autocomplete="off"></div>
+    <div><label for="f-how">Best way to reach you safely</label><select id="f-how"><option>Phone call</option><option>Text message</option><option>Email</option></select></div>
+    <div><label for="f-reach">Phone or email</label><input id="f-reach" autocomplete="off"></div>
+    <div><span style="font-weight:500;font-size:15px">Is it safe to leave a message?</span><div class="radios"><label><input type="radio" name="msg" id="f-yes" value="yes">Yes</label><label><input type="radio" name="msg" id="f-no" value="no" checked>No</label></div></div>
+    <div><label for="f-lang">Preferred language</label><select id="f-lang"><option>Somali</option><option>English</option><option>Other (we will find an interpreter)</option></select></div>
+    <div><label for="f-topic">What do you need help with?</label><select id="f-topic"><option>Safety and support from abuse</option><option>Immigration and legal help</option><option>Mediation or Early Neutral Evaluation</option><option>Housing or food</option><option>Health care</option><option>Jobs and money</option><option>Technology classes</option><option>Volunteering, donating or partnering</option><option>Something else</option></select></div>
+    <div><label for="f-msg">How can we help?</label><textarea id="f-msg" rows="4"></textarea></div>
+    <button class="btn" type="submit">Send</button>
+    <div class="ok" id="ok" role="status">This form is a preview and is not connected yet, so nothing was sent. Please call IWR or one of the crisis lines above.</div>
+  </form>
+</div></div>
+</section>
 </main>
 
-<div class="crisis">In danger right now? Call <a href="tel:911">911</a>. For confidential domestic violence support 24/7, call the National DV Hotline at <a href="tel:18007997233">1-800-799-7233</a>.</div>
-
+<style>
+footer{background:#000;border-top:4px solid var(--blue);color:#cfc6bb;padding:clamp(28px,4vw,52px) max(5vw,16px);font-size:15px}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px}footer a{color:#ff9a4d}footer b{color:#fff;display:block;margin-bottom:6px}
+</style>
 <footer>
   <div class="wrap">
-    <div class="foot">
-      <div>
-        <svg class="logo-svg foot-logo" role="img" aria-label="Immigrant Women Resources Organization" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120">
-  <g transform="translate(6 10)">
-    <path d="M50 50 C40 20 12 12 9 33 C7 50 30 57 50 54 Z" fill="#E8A317"/>
-    <path d="M50 50 C60 20 88 12 91 33 C93 50 70 57 50 54 Z" fill="#E8A317"/>
-    <path d="M50 56 C33 57 16 67 22 81 C28 92 46 80 50 60 Z" fill="#2E7D6B"/>
-    <path d="M50 56 C67 57 84 67 78 81 C72 92 54 80 50 60 Z" fill="#2E7D6B"/>
-    <g stroke="#FFFFFF" stroke-width="1.6" fill="none" stroke-linecap="round" opacity=".85">
-      <path d="M47 50 C38 40 26 32 16 31"/><path d="M53 50 C62 40 74 32 84 31"/>
-      <path d="M47 59 C40 66 33 72 28 79"/><path d="M53 59 C60 66 67 72 72 79"/>
-    </g>
-    <circle cx="50" cy="35" r="5.2" fill="#241F45"/>
-    <path d="M50 42 C46.5 42 45.5 50 46.4 60 L43 83 Q50 86.5 57 83 L53.6 60 C54.5 50 53.5 42 50 42 Z" fill="#241F45"/>
-    <path d="M48 30.5 C46 24 42 20 38 19" stroke="#241F45" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-    <path d="M52 30.5 C54 24 58 20 62 19" stroke="#241F45" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-  </g>
-  <text x="122" y="56" font-family="'Bricolage Grotesque','Avenir Next','Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="700" fill="#241F45" letter-spacing="-0.5">Immigrant Women</text>
-  <text x="123" y="88" font-family="'Avenir Next','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="600" fill="#2E7D6B" letter-spacing="3.2">RESOURCES ORGANIZATION</text>
-</svg>
-        <p>An immigrant women-led 501(c)(3) empowering immigrant women in Minnesota to achieve their full potential.</p><p style="margin-top:12px"><b style="color:#fff;letter-spacing:.04em">IMMIGRANT WOMEN RESOURCES</b><br>2727 E. 26TH ST, Suite 15<br>MINNEAPOLIS, MN 55406<br>Phone: <a href="tel:+16124733785">612-473-3785</a><br>Fax: 612-464-4347<br><a href="https://www.iwrmn.org">WWW.IWRMN.ORG</a><br><a href="mailto:info@iwrmn.org">info@iwrmn.org</a></p>
-      </div>
-      <div><h4>Services</h4><ul><li><a href="#services">Economic development</a></li><li><a href="#services">Education</a></li><li><a href="#services">Health &amp; human services</a></li><li><a href="#services">Senior women</a></li></ul></div>
-      <div><h4>Get involved</h4><ul><li><a href="#involved">Volunteer</a></li><li><a href="#involved">Partner with us</a></li><li><a href="#donate">Donate</a></li><li><a href="#programs">Events</a></li></ul></div>
-      
-    </div>
-    <div class="legal"><span>© <span id="yr">2026</span> Immigrant Women Resources · Minneapolis, MN</span><span>Privacy · Accessibility · Non-discrimination policy</span></div>
-    <p class="credit">Built by Nimo Abdi, Silicon Lakes AI</p>
+    <div><b>Immigrant Women Resources</b>Improving the lives of immigrant women in Minnesota.<br>2727 E. 26th St, Suite 15, Minneapolis, MN 55406<br>Phone: <a href="tel:6124733785">(612) 473-3785</a><br>Fax: (612) 464-4347<br>Email: <a href="mailto:info@iwrmn.org">info@iwrmn.org</a></div>
+    <div><b>Need help now?</b>Call 911 in an emergency.<br>Day One Crisis Line: 1-866-223-1111<br>Text: 612-399-9995</div>
+    <div><b>Explore</b><a href="#services">Services</a> · <a href="#mediation">Mediation</a> · <a href="#resources">Resources</a> · <a href="#partners">For funders</a> · <a href="#get-involved">Get involved</a> · <a href="#contact">Contact</a></div>
   </div>
 </footer>
 
 <script>
-  // Mobile menu
-  const menuBtn = document.querySelector('.menu-btn'), menu = document.getElementById('menu');
-  menuBtn.addEventListener('click', () => {
-    const open = menu.classList.toggle('open');
-    menuBtn.setAttribute('aria-expanded', open);
-  });
-  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { menu.classList.remove('open'); menuBtn.setAttribute('aria-expanded', false); }));
-
-  // Language pills (visual only until translations are added)
-  document.querySelectorAll('.langs button').forEach(b => b.addEventListener('click', () => {
-    document.querySelectorAll('.langs button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  }));
-
-  // Count-up stats
-  const counters = document.querySelectorAll('[data-count]');
-  const io = new IntersectionObserver(entries => entries.forEach(e => {
-    if (!e.isIntersecting) return;
-    const el = e.target, end = +el.dataset.count, suf = el.dataset.suffix || '';
-    const t0 = performance.now(), dur = 1400;
-    const tick = t => { const p = Math.min((t - t0) / dur, 1); el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))).toLocaleString() + (p === 1 ? suf : ''); if (p < 1) requestAnimationFrame(tick); };
-    requestAnimationFrame(tick); io.unobserve(el);
-  }), { threshold: .4 });
-  counters.forEach(c => io.observe(c));
-
-  // Donation amounts
-  const impact = document.querySelector('.impact'), donateBtn = document.getElementById('donate-btn');
-  document.querySelectorAll('.amounts button').forEach(b => b.addEventListener('click', () => {
-    document.querySelectorAll('.amounts button').forEach(x => x.setAttribute('aria-pressed', x === b));
-    impact.textContent = b.dataset.impact;
-    donateBtn.textContent = `Donate $${b.dataset.amt} →`;
-  }));
-
-  // Pre-fill contact topic from CTA buttons
-  document.querySelectorAll('[data-topic]').forEach(a => a.addEventListener('click', () => {
-    document.getElementById('topic').value = a.dataset.topic;
-  }));
-
-  // Contact form (front-end only)
-  document.getElementById('contact-form').addEventListener('submit', e => {
-    e.preventDefault();
-    const f = e.target;
-    if (!f.name.value.trim() || !f.contact.value.trim()) { (f.name.value.trim() ? f.contact : f.name).focus(); return; }
-    f.querySelector('.form-ok').style.display = 'block';
-    f.reset();
-  });
-
-  document.getElementById('yr').textContent = new Date().getFullYear();
+{
+const Q=[["Safety and advocacy","Support if someone at home is hurting or controlling you: safety plans, shelter, court and protection orders.","#help"],["Mediation and ENE","Court-certified Rule 114 neutrals and approved SENE and FENE providers for family, housing, employment, elder, neighborhood and cultural conflicts.","#mediation"],["Legal referrals","Connections to trusted immigration lawyers and legal aid, including U visa and VAWA help for survivors.","#services"],["Housing, food and health","Help with rent, food assistance, health coverage and women's health care.","#services"],["Jobs and technology","Job readiness, financial skills, and computer, smartphone and online safety classes.","#services"],["Family and community","Parenting support, childcare and school help, and women's leadership gatherings.","#services"]];
+const S=[
+["Safety and support from abuse","If someone at home is hurting, threatening or controlling you, including by using your immigration status against you, you are not alone and it is not your fault. Our advocates:",["help you make a safety plan","connect you to emergency shelter","go with you to court, the police or appointments if you want","help you apply for an order for protection","support you through healing, at your own pace"]],
+["Immigration and legal help","We connect you with trusted, free or low-cost immigration lawyers for green cards, citizenship, work permits and family petitions. If you have survived domestic violence or a crime, you may be able to apply for protection on your own, such as a U visa or a VAWA self-petition. We also refer women to legal aid for custody, divorce and housing cases. IWR staff do not give legal advice, but we help you understand the steps and stay with you through the process."],
+["Mediation and conflict resolution","Court-certified Rule 114 Qualified Neutrals and approved SENE and FENE providers help families, tenants, landlords, workers and neighbors resolve conflicts outside court, in Somali and English.",null,"#mediation","See mediation services"],
+["Housing help","We help you find safe, affordable housing, apply for emergency rental assistance, understand your lease and your rights as a tenant, and get help fast if you are facing eviction."],
+["Food and basic needs","We help you get groceries, halal and culturally familiar food, clothing, diapers and household items, and apply for SNAP food assistance and WIC."],
+["Health care","We help you find a clinic, enroll in Medical Assistance or MNsure coverage, and get prenatal, maternal and women's health care from providers who respect your culture and faith."],
+["Emotional well-being","Moving to a new country, raising a family and healing from hard experiences take great strength. We offer women's support circles and connect you with counselors who speak your language and understand your background."],
+["Jobs and financial independence","We help you understand your work permit, write a resume, prepare for interviews, find job training and learn to budget, save and build credit. Women who want to start a business get help with planning and finding funding."],
+["Technology education","Today, almost everything happens online. IWR helps women build the digital skills and confidence to do these things on their own, in a patient, women-only classroom with instruction in Somali and English. No experience needed.",["Computer basics: files, folders and printing","Smartphone skills: apps, video calls, maps and texts","Email and safe internet use, and online forms","Everyday life online: MNsure, county benefits, school apps, patient portals, banking","Job-ready tech: online applications, Word, Excel and Google tools","Online safety and privacy, including protection from someone monitoring your phone","Getting connected: help finding low-cost internet and devices"],"#contact","Sign up for a class"],
+["Learning English (referral)","IWR does not teach English classes. We connect you to free classes near you through Adult Basic Education programs and community partners, and help you find childcare and transportation so you can attend."],
+["Interpretation and help with forms","Our staff speak Somali and English and can arrange interpreters for other languages. We help you fill out applications for benefits, schools, health care and government services, and explain letters and bills you receive."],
+["Families and children","We offer parenting support, help finding affordable childcare, and help enrolling your children in school and talking with teachers."],
+["Leadership and community","Join other women at gatherings, leadership trainings and community events. We help women build friendships, learn about their rights, and use their voices on the issues that affect their families."]];
+const C=[["Community and court mediation","Disputes referred by the court or brought to us directly by community members, resolved before or instead of a trial."],["Housing mediation (landlord/tenant)","Repairs, late rent, deposits and lease problems, to help families keep their homes and avoid eviction filings."],["Employment mediation","Workplace disagreements between workers and employers, including pay, scheduling and treatment on the job."],["Elder mediation","Decisions about an aging parent's care, living arrangements, finances and family roles."],["Family mediation (shared parenting)","Separation and divorce, custody and parenting time, child support, property, and conflicts with extended family."],["Neighborhood disputes","Noise, parking, property lines, children and other everyday conflicts between neighbors."],["Cultural conflicts, misunderstandings and language differences","Conflicts that grow from different customs, expectations or languages, between families, community members, schools, landlords or service providers."],["Early Neutral Evaluation","Social (SENE) for custody and parenting time, and Financial (FENE) for support, maintenance and property, in family court cases."]];
+const L=[["Minnesota Day One Crisis Line","Domestic violence, sexual violence, trafficking, shelter","1-866-223-1111","Text 612-399-9995"],["Minnesota Crime Victim Support Line","Support and referrals for victims of crime","866-385-2699","Text 612-399-9977"],["National Domestic Violence Hotline","200+ languages","800-799-7233","Text START to 88788"]];
+const R=[["Safety","Domestic and sexual violence","Minnesota Day One Crisis Line","1-866-223-1111 · text 612-399-9995","Statewide, 24/7, connects to shelter"],["Safety","Domestic and family violence","Sewa-Asian Indian Family Wellness","952-912-9100 (24/7)","South Asian women and families; free health clinics"],["Safety","Domestic violence","Immigrant Women's Advocacy Project (Pillsbury United Communities)","612-338-5282","Minneapolis; also housing, food and daycare referrals"],["Safety","Domestic violence","Asian Women United of Minnesota","See their website","Asian community; multilingual 24/7 crisis line, legal advocacy"],["Legal","Immigration legal help","Immigrant Law Center of Minnesota","1-800-223-1368","U and T visas, VAWA, citizenship"],["Legal","Immigration legal help","The Advocates for Human Rights","612-341-9845","Asylum and immigration"],["Legal","Civil and immigration legal help","Mid-Minnesota Legal Aid","1-877-696-6529","Housing, family, benefits"],["Legal","Free lawyers","Volunteer Lawyers Network","612-752-6677","Pro bono legal help"],["Legal","Legal information","LawHelpMN","lawhelpmn.org","Self-help forms, find free lawyers"],["Courts","Early Neutral Evaluation","Minnesota Judicial Branch, Early Case Management/Early Neutral Evaluation","mncourts.gov","How SENE and FENE work in family court; IWR evaluators are approved SENE and FENE providers on the Rule 114 roster"],["Settling in","Resettlement, jobs, ESL","Somali Community Resettlement Services","Faribault 507-384-3553 · Rochester 507-258-5013","Somali and Spanish; Minneapolis, Faribault, Rochester"],["Courts","Family and housing mediation","Center for Multicultural Mediation","612-259-7705","Somali and East African communities"],["Any need","Any need","United Way 211","Dial 211","Statewide help finding local services"]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById('quick').innerHTML=Q.map(q=>`<article><h3>${esc(q[0])}</h3><p>${esc(q[1])}</p><a class="more" href="${q[2]}">Learn more</a></article>`).join('');
+document.getElementById('svc').innerHTML=S.map(s=>`<article id="${s[0].toLowerCase().replace(/[^a-z]+/g,'-')}"><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p>${s[2]?`<ul>${s[2].map(i=>`<li>${esc(i)}</li>`).join('')}</ul>`:''}<a class="btn" href="${s[3]||'#contact'}">${esc(s[4]||'Talk to an advocate')}</a></article>`).join('');
+document.getElementById('ctx').innerHTML=C.map(c=>`<div><b>${esc(c[0])}</b>${esc(c[1])}</div>`).join('');
+document.getElementById('lines').innerHTML=`<div class="line"><div><b>IWR help line</b><small>Mon–Fri, 9am–5pm</small></div><span class="ph">Phone: (612) 473-3785</span></div>`+L.map(l=>`<div class="line"><div><b>${esc(l[0])}</b><small>${esc(l[1])}${l[3]?' · '+esc(l[3]):''} · 24/7</small></div><span class="ph">${esc(l[2])}</span></div>`).join('');
+const cats=["All",...new Set(R.map(r=>r[0]))];let cur="All";
+const fl=document.getElementById('filters'),tb=document.getElementById('res');
+const drawR=()=>{fl.innerHTML=cats.map(c=>`<button type="button" aria-pressed="${c===cur}" data-c="${esc(c)}">${esc(c)}</button>`).join('');tb.innerHTML=R.filter(r=>cur==="All"||r[0]===cur).map(r=>`<tr><td data-l="Need">${esc(r[1])}</td><td data-l="Organization"><b>${esc(r[2])}</b></td><td data-l="Contact" class="nw">${esc(r[3])}</td><td data-l="Notes">${esc(r[4])}</td></tr>`).join('')};
+fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;drawR()});drawR();
+const views=["home","about","services","mediation","help","resources","partners","get-involved","contact"];
+const route=()=>{let h=location.hash.slice(1);if(!views.includes(h))h="home";for(const v of views)document.getElementById('v-'+v).classList.toggle('on',v===h);for(const a of document.querySelectorAll('.nav a.l'))a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+h);if(a11yFocus)window.scrollTo(0,0);if(document.querySelector('.nav a.l[aria-current]'))document.querySelector('.nav a.l[aria-current]').setAttribute('aria-current','page')};
+let a11yFocus=false;window.addEventListener('hashchange',()=>{a11yFocus=true;route()});route();
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').style.display='block'});
+}
 </script>
 </body>
 </html>

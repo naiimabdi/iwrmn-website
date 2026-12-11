@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="Illustration of four East African women standing together: Ethiopian, Kenyan, Somali and Eritrean, each in traditional dress">
+  <defs>
+    <linearGradient id="wsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb35c"/><stop offset="1" stop-color="#ff7a1a"/></linearGradient>
+    <pattern id="kit" width="24" height="24" patternUnits="userSpaceOnUse"><rect width="24" height="24" fill="#1f7a3f"/><path d="M0 12 L12 0 L24 12 L12 24z" fill="#ffc83d"/><circle cx="12" cy="12" r="4" fill="#c8202e"/><circle cx="0" cy="0" r="3" fill="#111"/><circle cx="24" cy="24" r="3" fill="#111"/><circle cx="24" cy="0" r="3" fill="#111"/><circle cx="0" cy="24" r="3" fill="#111"/></pattern>
+    <pattern id="flor" width="30" height="30" patternUnits="userSpaceOnUse"><rect width="30" height="30" fill="#6b2a8c"/><circle cx="8" cy="8" r="5" fill="#ff8fb1"/><circle cx="8" cy="8" r="2" fill="#ffd34d"/><circle cx="23" cy="22" r="4" fill="#ff8fb1"/><circle cx="23" cy="22" r="1.6" fill="#ffd34d"/><path d="M14 2 q4 4 0 8 q-4-4 0-8z" fill="#7ad08a"/></pattern>
+    <pattern id="tib" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#0b8a4a"/><path d="M0 8 L8 0 L16 8 L8 16z" fill="#ffc83d"/><path d="M4 8 L8 4 L12 8 L8 12z" fill="#d6262f"/></pattern>
+    <pattern id="tib2" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#1c4fa8"/><path d="M0 8 L8 0 L16 8 L8 16z" fill="#ffd34d"/><circle cx="8" cy="8" r="2.5" fill="#d6262f"/></pattern>
+  </defs>
+  <rect width="800" height="440" fill="url(#wsky)"/>
+  <circle cx="400" cy="190" r="150" fill="#ffd27a" opacity=".45"/>
+  <circle cx="400" cy="190" r="95" fill="#ffe2a3" opacity=".5"/>
+  <path d="M0 360 Q200 330 400 345 T800 335 V440 H0z" fill="#d95f0e"/>
+
+  <!-- 1 Ethiopian: white habesha kemis with tibeb, netela, braids -->
+  <g transform="translate(130 0)">
+    <path d="M-78 440 Q-80 300 -40 270 Q0 252 40 270 Q80 300 78 440z" fill="#fbf7ee"/>
+    <rect x="-12" y="272" width="24" height="168" fill="url(#tib)"/>
+    <path d="M-34 268 Q0 300 34 268 L30 262 Q0 288 -30 262z" fill="url(#tib)"/>
+    <rect x="-11" y="222" width="22" height="34" rx="8" fill="#8b5a3c"/>
+    <ellipse cx="0" cy="190" rx="38" ry="46" fill="#8b5a3c"/>
+    <path d="M-40 186 Q-42 140 0 136 Q42 140 40 186 Q34 160 0 156 Q-34 160 -40 186z" fill="#1a1110"/>
+    <g fill="#1a1110"><path d="M-36 160 l-6 70 6 0 6-66z"/><path d="M36 160 l6 70 -6 0 -6-66z"/></g>
+    <g stroke="#3a2620" stroke-width="1.5"><path d="M-22 142 V156M-8 138 V154M8 138 V154M22 142 V156"/></g>
+    <path d="M-62 300 Q-70 240 -40 210 Q-48 270 -20 300z" fill="#fffdf7" opacity=".95"/>
+    <path d="M-62 300 Q-40 296 -20 300" stroke="url(#tib)" stroke-width="6" fill="none"/>
+    <path d="M-15 184 q5 -4 10 0M5 184 q5 -4 10 0" stroke="#1a1110" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M-10 206 q10 8 20 0" stroke="#5a2a1e" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="0" cy="214" r="0" />
+  </g>
+
+  <!-- 2 Kenyan: kitenge dress, tall headwrap, beaded collar -->
+  <g transform="translate(305 6)">
+    <path d="M-80 434 Q-82 296 -42 266 Q0 250 42 266 Q82 296 80 434z" fill="url(#kit)"/>
+    <rect x="-11" y="218" width="22" height="34" rx="8" fill="#5e3a26"/>
+    <path d="M-40 262 Q0 298 40 262 Q38 254 30 252 Q0 280 -30 252 Q-38 254 -40 262z" fill="#d6262f"/>
+    <path d="M-34 258 Q0 288 34 258" stroke="#ffffff" stroke-width="3" fill="none" stroke-dasharray="4 4"/>
+    <ellipse cx="0" cy="186" rx="37" ry="45" fill="#5e3a26"/>
+    <path d="M-42 172 Q-50 110 -6 92 Q40 80 50 128 Q56 160 40 170 Q0 150 -42 172z" fill="#ffc83d"/>
+    <path d="M-30 160 Q0 140 34 158" stroke="#1f7a3f" stroke-width="7" fill="none"/>
+    <path d="M40 120 Q64 112 58 140" stroke="#ffc83d" stroke-width="14" fill="none" stroke-linecap="round"/>
+    <circle cx="-38" cy="200" r="5" fill="#ffc83d"/><circle cx="38" cy="200" r="5" fill="#ffc83d"/>
+    <path d="M-15 184 q5 -4 10 0M5 184 q5 -4 10 0" stroke="#140c08" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M-11 204 q11 9 22 0" stroke="#2e1810" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- 3 Somali: hijab, floral guntiino/dirac -->
+  <g transform="translate(485 2)">
+    <path d="M-80 438 Q-82 300 -42 270 Q0 254 42 270 Q82 300 80 438z" fill="url(#flor)"/>
+    <path d="M-58 300 Q-60 236 -40 214 Q-46 166 0 140 Q46 166 40 214 Q60 236 58 300 Q30 286 0 288 Q-30 286 -58 300z" fill="#0f7f8a"/>
+    <ellipse cx="0" cy="194" rx="31" ry="38" fill="#a06a45"/>
+    <path d="M-34 188 Q-36 150 0 146 Q36 150 34 188 Q30 162 0 158 Q-30 162 -34 188z" fill="#0b6670"/>
+    <path d="M-40 214 Q0 246 40 214" stroke="#0b6670" stroke-width="4" fill="none"/>
+    <path d="M-13 190 q5 -4 10 0M3 190 q5 -4 10 0" stroke="#1a1110" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M-9 208 q9 7 18 0" stroke="#5a2a1e" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- 4 Eritrean: white zuria with tilet border, braided hair, netsela on shoulder -->
+  <g transform="translate(665 4)">
+    <path d="M-78 436 Q-80 298 -40 268 Q0 252 40 268 Q80 298 78 436z" fill="#fffaf0"/>
+    <path d="M-78 420 H78 V436 H-78z" fill="url(#tib2)"/>
+    <rect x="-10" y="272" width="20" height="150" fill="url(#tib2)"/>
+    <path d="M30 266 Q76 290 72 436 L50 436 Q54 300 20 272z" fill="#fffdf7"/>
+    <path d="M30 266 Q76 290 72 436" stroke="url(#tib2)" stroke-width="7" fill="none"/>
+    <rect x="-11" y="220" width="22" height="34" rx="8" fill="#7a4c33"/>
+    <ellipse cx="0" cy="188" rx="37" ry="45" fill="#7a4c33"/>
+    <path d="M-40 186 Q-44 132 0 128 Q44 132 40 186 Q38 156 0 150 Q-38 156 -40 186z" fill="#1a1110"/>
+    <g stroke="#3a2620" stroke-width="2" fill="none"><path d="M-26 140 Q-24 148 -22 156M-12 134 Q-11 144 -10 152M0 132 V150M12 134 Q11 144 10 152M26 140 Q24 148 22 156"/></g>
+    <path d="M-38 176 Q-48 210 -40 236 Q-30 214 -32 180z" fill="#1a1110"/>
+    <path d="M38 176 Q48 210 40 236 Q30 214 32 180z" fill="#1a1110"/>
+    <circle cx="0" cy="156" r="4" fill="#ffc83d"/>
+    <path d="M-15 186 q5 -4 10 0M5 186 q5 -4 10 0" stroke="#1a1110" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M-10 206 q10 8 20 0" stroke="#4a2418" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
