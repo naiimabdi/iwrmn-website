@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Immigrant Women Resources</title>
+<link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&family=Plus+Jakarta+Sans:wght@800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&family=Plus+Jakarta+Sans:wght@800&family=Montserrat:wght@600;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE  occasion: a warm, trustworthy community website for immigrant women
    IDEA   an open door: "one place to start", lit from inside
@@ -44,6 +45,17 @@ p{max-width:68ch;margin:0 0 1em}a{color:var(--blue)}
 .nav a.l{color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:999px;font-size:15px}
 .nav a.l[aria-current=page]{background:var(--sky);color:var(--blue);font-weight:500}
 @media(max-width:860px){.nav .links{order:3;width:100%;display:flex;overflow-x:auto;gap:2px}.nav a.l{flex:none}}
+.top{background:#faf7f2;border-bottom:3px solid #ff7a1a}
+.nav a.l{color:#14100d;font-weight:500}.nav a.l[aria-current=page]{background:#ffe6cf;color:#8f3f00}
+.logo{gap:10px;color:#0d0d0d}.logo img{width:58px;height:58px}
+.lt{font-family:Montserrat,Lexend,sans-serif;font-weight:800;text-transform:uppercase;line-height:1.1;color:#0d0d0d}
+.lt em{display:block;font-style:normal;color:#e8701c;letter-spacing:.24em}
+.logo .lt{font-size:16px}.logo .lt em{font-size:13px;margin-top:2px}
+.lockup{background:#faf7f2;color:#14100d;border-radius:18px;max-width:1240px;margin:0 auto 32px;padding:24px 16px;text-align:center}
+.lk{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:20px;text-align:left}.lk img{width:150px;height:150px}
+.lk .lt{font-size:clamp(28px,4vw,40px);border-left:3px solid #e8701c;padding-left:22px}.lk .lt em{font-size:.66em;margin-top:6px}
+.lockup p{max-width:none;margin:14px 0 0;font-family:Montserrat,Lexend,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.14em;font-size:13px}.lockup i{color:#e8701c;font-style:normal;padding:0 8px;font-size:18px}
+@media(max-width:1060px){.nav .links{order:3;width:100%;display:flex;overflow-x:auto;gap:2px}.nav a.l{flex:none}}
 </style>
 <div class="alert" role="region" aria-label="Emergency help">
   <span><b>In danger? Call 911.</b></span>
@@ -53,7 +65,7 @@ p{max-width:68ch;margin:0 0 1em}a{color:var(--blue)}
 </div>
 <header class="top">
   <nav class="nav" aria-label="Main">
-    <a class="logo" href="#home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#ff7a1a"/><path d="M11 28V12a6 6 0 0 1 12 0v16" fill="none" stroke="#111" stroke-width="3"/><path d="M14 28V14a3 3 0 0 1 6 0v14" fill="#ff6a4d"/><path d="M17 4l1.4 2.9 3.1.4-2.3 2.2.6 3.1-2.8-1.5-2.8 1.5.6-3.1-2.3-2.2 3.1-.4z" fill="#fff"/></svg>IWR</a>
+    <a class="logo" href="#home" aria-label="Immigrant Women Resources, home"><img src="images/logo-mark.png" alt="" width="58" height="58"><span class="lt">Immigrant Women<em>Resources</em></span></a>
     <div class="links">
       <a class="l" href="#about">About</a><a class="l" href="#services">Services</a><a class="l" href="#mediation">Mediation</a><a class="l" href="#help">Get help</a><a class="l" href="#partners">Service providers</a><a class="l" href="#get-involved">Donate</a><a class="l" href="#contact">Contact</a>
     </div>
@@ -528,6 +540,10 @@ footer{background:#000;border-top:4px solid var(--blue);color:#cfc6bb;padding:cl
 footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px}footer a{color:#ff9a4d}footer b{color:#fff;display:block;margin-bottom:6px}
 </style>
 <footer>
+  <div class="lockup">
+    <div class="lk"><img src="images/logo-mark.png" alt="" width="150" height="150"><span class="lt">Immigrant<br>Women<em>Resources</em></span></div>
+    <p>Empower <i>•</i> Support <i>•</i> Build brighter futures</p>
+  </div>
   <div class="wrap">
     <div><b>Immigrant Women Resources</b>Improving the lives of immigrant women in Minnesota.<br>2727 E. 26th St, Suite 15, Minneapolis, MN 55406<br>Phone: <a href="tel:6124733785">(612) 473-3785</a><br>Fax: (612) 464-4347<br>Email: <a href="mailto:info@iwrmn.org">info@iwrmn.org</a></div>
     <div><b>Need help now?</b>Call 911 in an emergency.<br>Day One Crisis Line: 1-866-223-1111<br>Text: 612-399-9995</div>
