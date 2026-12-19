@@ -535,17 +535,20 @@ input,select,textarea{width:100%;font:inherit;font-size:16px;padding:12px;border
     </dl>
     <p style="margin-top:16px;font-size:15px">IWR is not an emergency service. If you are in danger, call 911.</p>
   </div>
-  <form id="f" novalidate>
-    <p style="font-weight:700">This form does not send yet. Please call <a href="tel:6124733785">(612) 473-3785</a> or email <a href="mailto:info@iwrmn.org">info@iwrmn.org</a>.</p>
-    <div><label for="f-name">Name (optional)</label><input id="f-name" autocomplete="off"></div>
-    <div><label for="f-how">Best way to reach you safely</label><select id="f-how"><option>Phone call</option><option>Text message</option><option>Email</option></select></div>
-    <div><label for="f-reach">Phone or email</label><input id="f-reach" autocomplete="off"></div>
-    <div><span style="font-weight:500;font-size:15px">Is it safe to leave a message?</span><div class="radios"><label><input type="radio" name="msg" id="f-yes" value="yes">Yes</label><label><input type="radio" name="msg" id="f-no" value="no" checked>No</label></div></div>
-    <div><label for="f-lang">Preferred language</label><select id="f-lang"><option>Somali</option><option>English</option><option>Other (we will find an interpreter)</option></select></div>
-    <div><label for="f-topic">What do you need help with?</label><select id="f-topic"><option>Safety and support from abuse</option><option>Immigration and legal help</option><option>Mediation or Early Neutral Evaluation</option><option>Housing or food</option><option>Health care</option><option>Jobs and money</option><option>Technology classes</option><option>Volunteering, donating or partnering</option><option>Something else</option></select></div>
-    <div><label for="f-msg">How can we help?</label><textarea id="f-msg" rows="4"></textarea></div>
+  <form id="f" action="https://formsubmit.co/info@iwrmn.org" method="POST" novalidate>
+    <input type="hidden" name="_subject" value="New message from the IWR website">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div><label for="f-name">Name (optional)</label><input id="f-name" name="Name" autocomplete="off"></div>
+    <div><label for="f-how">Best way to reach you safely</label><select id="f-how" name="Best way to reach"><option>Phone call</option><option>Text message</option><option>Email</option></select></div>
+    <div><label for="f-reach">Phone or email</label><input id="f-reach" name="Phone or email" autocomplete="off"></div>
+    <div><span style="font-weight:500;font-size:15px">Is it safe to leave a message?</span><div class="radios"><label><input type="radio" name="Safe to leave a message" id="f-yes" value="yes">Yes</label><label><input type="radio" name="Safe to leave a message" id="f-no" value="no" checked>No</label></div></div>
+    <div><label for="f-lang">Preferred language</label><select id="f-lang" name="Language"><option>Somali</option><option>English</option><option>Other (we will find an interpreter)</option></select></div>
+    <div><label for="f-topic">What do you need help with?</label><select id="f-topic" name="Needs help with"><option>Safety and support from abuse</option><option>Immigration and legal help</option><option>Mediation or Early Neutral Evaluation</option><option>Housing or food</option><option>Health care</option><option>Jobs and money</option><option>Technology classes</option><option>Volunteering, donating or partnering</option><option>Something else</option></select></div>
+    <div><label for="f-msg">How can we help?</label><textarea id="f-msg" name="Message" rows="4"></textarea></div>
     <button class="btn" type="submit">Send</button>
-    <div class="ok" id="ok" role="status">This form is a preview and is not connected yet, so nothing was sent. Please call IWR or one of the crisis lines above.</div>
+    <div class="ok" id="ok" role="status">Thank you. Your message was sent and IWR will reach out using the way you chose. If you are in danger, call 911 or one of the crisis lines above.</div>
   </form>
 </div></div>
 </section>
@@ -621,7 +624,14 @@ fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
 const views=["home","about","services","mediation","help","resources","partners","get-involved","contact"];
 const route=()=>{let h=location.hash.slice(1);if(!views.includes(h))h="home";for(const v of views)document.getElementById('v-'+v).classList.toggle('on',v===h);for(const a of document.querySelectorAll('.nav a.l'))a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+h);if(a11yFocus)window.scrollTo(0,0);if(document.querySelector('.nav a.l[aria-current]'))document.querySelector('.nav a.l[aria-current]').setAttribute('aria-current','page')};
 let a11yFocus=false;window.addEventListener('hashchange',()=>{a11yFocus=true;route()});route();
-document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').style.display='block'});
+document.getElementById('f').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,ok=document.getElementById('ok'),b=f.querySelector('button[type=submit]');
+if(!f.querySelector('#f-reach').value.trim()&&!f.querySelector('#f-msg').value.trim()){ok.textContent='Please add a phone number, an email or a message so we can reach you.';ok.style.display='block';return}
+b.disabled=true;b.textContent='Sending...';
+try{const r=await fetch('https://formsubmit.co/ajax/info@iwrmn.org',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)});const d=await r.json().catch(()=>({}));
+if(!r.ok||d.success==='false'||d.success===false)throw 0;
+ok.textContent='Thank you. Your message was sent and IWR will reach out using the way you chose. If you are in danger, call 911 or one of the crisis lines above.';f.reset()}
+catch(_){ok.innerHTML='Sorry, your message could not be sent. Please call <a href="tel:6124733785">(612) 473-3785</a> or email <a href="mailto:info@iwrmn.org">info@iwrmn.org</a>.'}
+ok.style.display='block';b.disabled=false;b.textContent='Send'});
 }
 </script>
 </body>
