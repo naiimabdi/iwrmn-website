@@ -628,9 +628,9 @@ document.getElementById('f').addEventListener('submit',async e=>{e.preventDefaul
 if(!f.querySelector('#f-reach').value.trim()&&!f.querySelector('#f-msg').value.trim()){ok.textContent='Please add a phone number, an email or a message so we can reach you.';ok.style.display='block';return}
 b.disabled=true;b.textContent='Sending...';
 try{const r=await fetch('https://formsubmit.co/ajax/info@iwrmn.org',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)});const d=await r.json().catch(()=>({}));
-if(!r.ok||d.success==='false'||d.success===false)throw 0;
+if(!r.ok||d.success==='false'||d.success===false)throw (d.message||('Error '+r.status));
 ok.textContent='Thank you. Your message was sent and IWR will reach out using the way you chose. If you are in danger, call 911 or one of the crisis lines above.';f.reset()}
-catch(_){ok.innerHTML='Sorry, your message could not be sent. Please call <a href="tel:6124733785">(612) 473-3785</a> or email <a href="mailto:info@iwrmn.org">info@iwrmn.org</a>.'}
+catch(err){ok.innerHTML='Sorry, your message could not be sent. Please call <a href="tel:6124733785">(612) 473-3785</a> or email <a href="mailto:info@iwrmn.org">info@iwrmn.org</a>.'+(typeof err==='string'&&err?'<br><small>Reason: '+err.replace(/[<>&]/g,'')+'</small>':'')}
 ok.style.display='block';b.disabled=false;b.textContent='Send'});
 }
 </script>
